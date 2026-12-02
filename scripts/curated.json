@@ -293,6 +293,17 @@
         "Docker"
       ],
       "summary": "Defensive security-review workspace for project files. Runs 100 checks on HTML, ZIP, HAR and JSON snapshots, and produces English reports with PDF and SARIF export."
+    },
+    "Tashkeel-AI": {
+      "title": "Tashkeel AI",
+      "category": "AI",
+      "featured": true,
+      "tags": [
+        "Qwen2.5",
+        "QLoRA",
+        "FastAPI"
+      ],
+      "summary": "Arabic text diacritisation (tashkeel) with Qwen2.5-0.5B, adapted with response-only SFT and QLoRA. Includes official evaluation, per-mark error analysis, a robustness study and a local web demo."
     }
   }
 }

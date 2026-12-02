@@ -117,7 +117,7 @@
     "cv": "Ahmed-Sameh-CV.pdf",
     "avatar": "https://avatars.githubusercontent.com/u/223122166?v=4",
     "followers": 4,
-    "public_repos": 18,
+    "public_repos": 19,
     "bio": "Robotics Engineering student | Low-level & systems enthusiast (8086, OS, CPU pipeline) | Python, C, Assembly, Linux",
     "url": "https://github.com/ahmedrp-tech",
     "since": "2025"
@@ -284,6 +284,30 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-12-02T21:57:11Z",
+      "image": null,
+      "curated": true
+    },
+    {
+      "name": "Tashkeel-AI",
+      "title": "Tashkeel AI",
+      "summary": "Arabic text diacritisation (tashkeel) with Qwen2.5-0.5B, adapted with response-only SFT and QLoRA. Includes official evaluation, per-mark error analysis, a robustness study and a local web demo.",
+      "category": "AI",
+      "tags": [
+        "Qwen2.5",
+        "QLoRA",
+        "FastAPI"
+      ],
+      "featured": true,
+      "language": "Python",
+      "languages": {
+        "Python": 146582,
+        "HTML": 1440
+      },
+      "url": "https://github.com/ahmedrp-tech/Tashkeel-AI",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-12-02T23:43:49Z",
       "image": null,
       "curated": true
     },
@@ -503,48 +527,48 @@
   "languages": [
     {
       "name": "Python",
-      "repos": 5,
-      "pct": 21.7
+      "repos": 6,
+      "pct": 24.0
+    },
+    {
+      "name": "HTML",
+      "repos": 4,
+      "pct": 16.0
     },
     {
       "name": "JavaScript",
       "repos": 4,
-      "pct": 17.4
+      "pct": 16.0
     },
     {
       "name": "CSS",
       "repos": 3,
-      "pct": 13.0
-    },
-    {
-      "name": "HTML",
-      "repos": 3,
-      "pct": 13.0
+      "pct": 12.0
     },
     {
       "name": "Java",
       "repos": 2,
-      "pct": 8.7
+      "pct": 8.0
     },
     {
       "name": "Jupyter Notebook",
       "repos": 2,
-      "pct": 8.7
+      "pct": 8.0
     },
     {
       "name": "C",
       "repos": 2,
-      "pct": 8.7
+      "pct": 8.0
     },
     {
       "name": "Dockerfile",
       "repos": 1,
-      "pct": 4.3
+      "pct": 4.0
     },
     {
       "name": "Assembly",
       "repos": 1,
-      "pct": 4.3
+      "pct": 4.0
     }
   ],
   "excluded": [

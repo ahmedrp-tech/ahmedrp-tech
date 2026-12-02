@@ -65,5 +65,12 @@ M["Marsad"]=()=>{let rows="";const F=[["HIGH","Missing CSP header","#ef4444"],["
  F.forEach((f,i)=>{rows+=r(24,66+i*21,250,17,"#0e1a30",4)+r(28,70+i*21,30,9,f[2],3)+t(43,77+i*21,f[0],5.5,"#04121f","middle","700")+t(66,77+i*21,f[1],7,"#d7e3ff")});
  let ring="";const C=2*Math.PI*26;ring=c(335,92,26,"none","#14203a")+`<circle cx="335" cy="92" r="26" fill="none" stroke="#38f9d7" stroke-width="7" stroke-dasharray="${C*.72} ${C}" transform="rotate(-90 335 92)"/>`+t(335,95,"72",13,"#e8f4ff","middle","700")+t(335,130,"SCORE",5.5,"#8fa0c4","middle");
  return WIN("marsad  |  project review  |  EN",r(24,38,86,16,"#14203a",8)+t(67,49,"report.html",6.5,"#6ee7ff","middle")+r(116,38,70,16,"#38bdf8",8)+t(151,49,"RUN 100 CHECKS",5.5,"#04121f","middle","700")+t(378,49,"MARSAD",8,"#38f9d7","end","700")+rows+ring+r(24,176,60,0,"#000")+r(300,150,70,16,"#14203a",8)+t(335,161,"EXPORT PDF",6,"#8fa0c4","middle"))};
+M["Tashkeel-AI"]=()=>{const AR="font-family='Amiri,Noto Naskh Arabic,Segoe UI,Tahoma,serif'";
+ const ta=(x,y,s,sz,col)=>`<text x="${x}" y="${y}" font-size="${sz}" fill="${col}" text-anchor="end" direction="rtl" ${AR}>${s}</text>`;
+ return WIN("tashkeel_web  |  localhost:8765  |  playground",
+  t(30,50,"INPUT",6,"#8fa0c4")+r(24,54,352,34,"#0e1a30",5)+ta(366,77,"\u0630\u0647\u0628 \u0627\u0644\u0637\u0627\u0644\u0628 \u0625\u0644\u0649 \u0627\u0644\u0645\u062f\u0631\u0633\u0629",16,"#d7e3ff")+
+  r(24,96,70,16,"#38bdf8",8)+t(59,107,"DIACRITISE",6,"#04121f","middle","700")+r(100,96,84,16,"#14203a",8)+t(142,107,"strip existing marks",5.5,"#8fa0c4","middle")+
+  t(30,128,"OUTPUT",6,"#8fa0c4")+r(24,132,352,34,"#0e1a30",5,"#38f9d7")+ta(366,155,"\u0630\u064e\u0647\u064e\u0628\u064e \u0627\u0644\u0637\u064e\u0651\u0627\u0644\u0650\u0628\u064f \u0625\u0650\u0644\u064e\u0649 \u0627\u0644\u0652\u0645\u064e\u062f\u0652\u0631\u064e\u0633\u064e\u0629\u0650",16,"#38f9d7")+
+  r(300,172,76,10,"#14203a",5)+t(338,179.5,"valid output",5,"#4ade80","middle"))};
 window.CONCEPT=function(name){return M[name]?`<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Concept preview">${M[name]()}</svg>`:null};
 })();
