@@ -28,7 +28,7 @@ M["Parallel-Tic-Tac-Toe-Explorer"]=()=>{let b="";const mk=["X","O","X","","X","O
  let th="";for(let i=0;i<8;i++){th+=r(150+i*29,140,25,10,i%3==0?"#38f9d7":i%3==1?"#38bdf8":"#a78bfa",3)}
  return WIN("Parallel XO Explorer  |  Swing",b+t(150,46,"EXECUTION TIME",6,"#8fa0c4")+bars+t(150,134,"LIVE THREADS",6,"#8fa0c4")+th+r(28,150,98,22,"#38bdf8",5)+t(77,164,"EXPLORE ALL",7,"#04121f","middle","700"))};
 M["Arabic-English-Transformer-PR-Project-"]=()=>{let h="";for(let i=0;i<5;i++)for(let j=0;j<6;j++){const v=Math.abs(Math.sin(i*2.1+j*1.3))*(i==j||i==j-1?1:.35);h+=r(240+j*18,100+i*13,16,11,`rgba(255,122,26,${.15+v*.85})`,2)}
- return WIN("Arabic to English  |  Transformer (PyTorch)",r(24,40,170,46,"#0e1a30",5)+t(30,50,"ARABIC",5.5,"#8fa0c4")+`<text x="186" y="74" font-size="17" fill="#e8eefc" text-anchor="end" direction="rtl" font-family="Segoe UI,Tahoma,Arial,sans-serif">مرحبا بالعالم</text>`+
+ return WIN("Arabic to English  |  Transformer (PyTorch)",r(24,40,170,46,"#0e1a30",5)+t(30,50,"ARABIC",5.5,"#8fa0c4")+`<text x="186" y="74" font-size="17" fill="#e8eefc" text-anchor="end" font-family="Segoe UI,Tahoma,Arial,sans-serif">مرحبا بالعالم</text>`+
  r(206,40,170,46,"#0e1a30",5)+t(212,50,"ENGLISH",5.5,"#8fa0c4")+t(212,74,"Hello, world",12,"#38f9d7")+
  t(24,104,"ATTENTION",5.5,"#8fa0c4")+h+t(24,126,"loss",6,"#8fa0c4")+`<path d="M24 170C60 140 80 150 110 140S170 148 200 130" stroke="#38bdf8" stroke-width="2" fill="none"/><path d="M24 172C60 150 90 158 120 150S170 156 200 146" stroke="#ff7a1a" stroke-width="2" fill="none"/>`+t(24,182,"train / val",6,"#8fa0c4"))};
 M["Blood-Cell-Detection-CV"]=()=>{let s="";const P=[[50,60],[88,52],[124,70],[70,98],[110,112],[150,96],[190,60],[232,70],[200,108],[170,138],[130,150],[84,142],[250,120],[40,130]];
@@ -66,7 +66,7 @@ M["Marsad"]=()=>{let rows="";const F=[["HIGH","Missing CSP header","#ef4444"],["
  let ring="";const C=2*Math.PI*26;ring=c(335,92,26,"none","#14203a")+`<circle cx="335" cy="92" r="26" fill="none" stroke="#38f9d7" stroke-width="7" stroke-dasharray="${C*.72} ${C}" transform="rotate(-90 335 92)"/>`+t(335,95,"72",13,"#e8f4ff","middle","700")+t(335,130,"SCORE",5.5,"#8fa0c4","middle");
  return WIN("marsad  |  project review  |  EN",r(24,38,86,16,"#14203a",8)+t(67,49,"report.html",6.5,"#6ee7ff","middle")+r(116,38,70,16,"#38bdf8",8)+t(151,49,"RUN 100 CHECKS",5.5,"#04121f","middle","700")+t(378,49,"MARSAD",8,"#38f9d7","end","700")+rows+ring+r(24,176,60,0,"#000")+r(300,150,70,16,"#14203a",8)+t(335,161,"EXPORT PDF",6,"#8fa0c4","middle"))};
 M["Tashkeel-AI"]=()=>{const AR="font-family='Amiri,Noto Naskh Arabic,Segoe UI,Tahoma,serif'";
- const ta=(x,y,s,sz,col)=>`<text x="${x}" y="${y}" font-size="${sz}" fill="${col}" text-anchor="end" direction="rtl" ${AR}>${s}</text>`;
+ const ta=(x,y,s,sz,col)=>`<text x="${x}" y="${y}" font-size="${sz}" fill="${col}" text-anchor="end" ${AR}>${s}</text>`;
  return WIN("tashkeel_web  |  localhost:8765  |  playground",
   t(30,50,"INPUT",6,"#8fa0c4")+r(24,54,352,34,"#0e1a30",5)+ta(366,77,"\u0630\u0647\u0628 \u0627\u0644\u0637\u0627\u0644\u0628 \u0625\u0644\u0649 \u0627\u0644\u0645\u062f\u0631\u0633\u0629",16,"#d7e3ff")+
   r(24,96,70,16,"#38bdf8",8)+t(59,107,"DIACRITISE",6,"#04121f","middle","700")+r(100,96,84,16,"#14203a",8)+t(142,107,"strip existing marks",5.5,"#8fa0c4","middle")+
