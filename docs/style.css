@@ -88,3 +88,5 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:60px 24px 40px
 .card:hover .cover img,.card:hover .cover svg{transform:scale(1.06)}
 .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(18,24,41,.9))}
 .cert a{color:var(--a)}
+html,body{overflow-x:hidden}
+@media(max-width:600px){.nav nav a:nth-child(n+3){display:none}.nav{padding:12px 18px}.stats{gap:20px}.photo{width:200px;height:200px}.hero-card{margin-top:20px}}
