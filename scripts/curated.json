@@ -1,287 +1,298 @@
 {
- "profile": {
-  "login": "ahmedrp-tech",
-  "name": "Ahmed Sameh Ibrahim",
-  "headline": "Robotics and Embedded Systems student",
-  "tagline": "Robotics Engineering student at Helwan University who loves low-level systems, embedded robotics and AI. Python, C, Assembly, Linux.",
-  "location": "Cairo, Egypt",
-  "email": "ahmedadisameh20@gmail.com",
-  "linkedin": "https://www.linkedin.com/in/ahmed-sameh-b36990341",
-  "interests": [
-   "Operating systems",
-   "CPU architecture",
-   "Embedded robotics",
-   "AI with Python",
-   "Automation"
+  "profile": {
+    "login": "ahmedrp-tech",
+    "name": "Ahmed Sameh Ibrahim",
+    "headline": "Robotics and Embedded Systems student",
+    "tagline": "Robotics Engineering student at Helwan University who loves low-level systems, embedded robotics and AI. Python, C, Assembly, Linux.",
+    "location": "Cairo, Egypt",
+    "email": "ahmedadisameh20@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ahmed-sameh-b36990341",
+    "interests": [
+      "Operating systems",
+      "CPU architecture",
+      "Embedded robotics",
+      "AI with Python",
+      "Automation"
+    ],
+    "tools": [
+      "Linux",
+      "Bash",
+      "Git",
+      "GCC",
+      "Make"
+    ],
+    "learning": "Linux systems programming and computer architecture",
+    "certificates": [
+      {
+        "title": "CS50's Introduction to AI with Python (Harvard)",
+        "note": "August 2025",
+        "url": "https://certificates.cs50.io/f31dd1e9-a02e-4ff5-a3a3-f90ca87bf5e7"
+      },
+      {
+        "title": "Python, ITI (Maharat Tech)",
+        "note": "March 2026",
+        "url": ""
+      }
+    ],
+    "about": [
+      "I'm a Robotics and Embedded Systems student at Helwan University with a strong background in Python, C and Linux. I like understanding how things work from the bottom up: from 8086 assembly and CPU pipelines to microcontrollers and ROS-based robots.",
+      "I turn course assignments into real tools: an ESP32 line-following robot, a multi-core CPU simulator with MSI cache coherence, a Transformer that translates Arabic to English, and more. I focus on automation, system design and careful troubleshooting."
+    ],
+    "highlights": [
+      "Familiar with schematics and circuit diagrams",
+      "Basic AutoCAD",
+      "Understanding of automation systems",
+      "Strong troubleshooting skills"
+    ],
+    "education": [
+      {
+        "school": "Helwan University",
+        "place": "Cairo, Egypt",
+        "degree": "Robotics Engineering",
+        "period": "Jan 2023 - Present",
+        "detail": "Focus: robotics, embedded systems and automation. Skills: C, C++, Python, Linux, ROS, microcontrollers."
+      }
+    ],
+    "experience": [
+      {
+        "role": "Machine Learning Member",
+        "org": "IEEE",
+        "period": "Jan 2024 - Feb 2024",
+        "detail": "Applied machine learning concepts to practical tasks and mini-projects, with data analysis and basic model building in Python, working in a technical team."
+      }
+    ],
+    "skill_groups": [
+      {
+        "name": "Programming",
+        "items": [
+          "Python",
+          "C",
+          "C++",
+          "Java (OOP)",
+          "Assembly (8086)",
+          "HTML / CSS / JavaScript"
+        ]
+      },
+      {
+        "name": "Robotics and embedded",
+        "items": [
+          "Microcontrollers (ESP32)",
+          "ROS",
+          "Sensors and basic electronics",
+          "Automation systems",
+          "Schematics and circuit diagrams",
+          "AutoCAD (basic)"
+        ]
+      },
+      {
+        "name": "Systems",
+        "items": [
+          "Linux",
+          "Operating systems",
+          "Computer architecture",
+          "CPU pipelines and caches"
+        ]
+      },
+      {
+        "name": "Ways of working",
+        "items": [
+          "Problem solving",
+          "System design",
+          "Troubleshooting",
+          "Analytical thinking"
+        ]
+      }
+    ],
+    "languages_spoken": [
+      {
+        "name": "Arabic",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Proficient"
+      }
+    ],
+    "photo": "img/ahmed.jpg",
+    "cv": "Ahmed-Sameh-CV.pdf"
+  },
+  "exclude": [
+    "ahmedrp-tech",
+    "todo-list",
+    "ahmedrp-tech.github.io"
   ],
-  "tools": [
-   "Linux",
-   "Bash",
-   "Git",
-   "GCC",
-   "Make"
-  ],
-  "learning": "Linux systems programming and computer architecture",
-  "certificates": [
-   {
-    "title": "CS50's Introduction to AI with Python (Harvard)",
-    "note": "August 2025",
-    "url": "https://certificates.cs50.io/f31dd1e9-a02e-4ff5-a3a3-f90ca87bf5e7"
-   },
-   {
-    "title": "Python, ITI (Maharat Tech)",
-    "note": "March 2026",
-    "url": ""
-   }
-  ],
-  "about": [
-   "I'm a Robotics and Embedded Systems student at Helwan University with a strong background in Python, C and Linux. I like understanding how things work from the bottom up: from 8086 assembly and CPU pipelines to microcontrollers and ROS-based robots.",
-   "I turn course assignments into real tools: an ESP32 line-following robot, a multi-core CPU simulator with MSI cache coherence, a Transformer that translates Arabic to English, and more. I focus on automation, system design and careful troubleshooting."
-  ],
-  "highlights": [
-   "Familiar with schematics and circuit diagrams",
-   "Basic AutoCAD",
-   "Understanding of automation systems",
-   "Strong troubleshooting skills"
-  ],
-  "education": [
-   {
-    "school": "Helwan University",
-    "place": "Cairo, Egypt",
-    "degree": "Robotics Engineering",
-    "period": "Jan 2023 - Present",
-    "detail": "Focus: robotics, embedded systems and automation. Skills: C, C++, Python, Linux, ROS, microcontrollers."
-   }
-  ],
-  "experience": [
-   {
-    "role": "Machine Learning Member",
-    "org": "IEEE",
-    "period": "Jan 2024 - Feb 2024",
-    "detail": "Applied machine learning concepts to practical tasks and mini-projects, with data analysis and basic model building in Python, working in a technical team."
-   }
-  ],
-  "skill_groups": [
-   {
-    "name": "Programming",
-    "items": [
-     "Python",
-     "C",
-     "C++",
-     "Java (OOP)",
-     "Assembly (8086)",
-     "HTML / CSS / JavaScript"
-    ]
-   },
-   {
-    "name": "Robotics and embedded",
-    "items": [
-     "Microcontrollers (ESP32)",
-     "ROS",
-     "Sensors and basic electronics",
-     "Automation systems",
-     "Schematics and circuit diagrams",
-     "AutoCAD (basic)"
-    ]
-   },
-   {
-    "name": "Systems",
-    "items": [
-     "Linux",
-     "Operating systems",
-     "Computer architecture",
-     "CPU pipelines and caches"
-    ]
-   },
-   {
-    "name": "Ways of working",
-    "items": [
-     "Problem solving",
-     "System design",
-     "Troubleshooting",
-     "Analytical thinking"
-    ]
-   }
-  ],
-  "languages_spoken": [
-   {
-    "name": "Arabic",
-    "level": "Native"
-   },
-   {
-    "name": "English",
-    "level": "Proficient"
-   }
-  ],
-  "photo": "img/ahmed.jpg",
-  "cv": "Ahmed-Sameh-CV.pdf"
- },
- "exclude": [
-  "ahmedrp-tech",
-  "todo-list",
-  "ahmedrp-tech.github.io"
- ],
- "projects": {
-  "CPU-Pipeline-Simulator-Multi-Core-Cache-Coherence-": {
-   "title": "CPU Pipeline Simulator",
-   "category": "Systems",
-   "featured": true,
-   "tags": [
-    "5-stage pipeline",
-    "Cache",
-    "MSI coherence",
-    "GUI"
-   ],
-   "summary": "Educational CPU simulator with a 5-stage pipeline, hazard detection, branch handling, caches, 2 to 4 cores with MSI cache coherence, CLI tools and a GUI dashboard."
-  },
-  "8086-Live-32-Bit-Arithmetic-Analyzer": {
-   "title": "8086 32-Bit Arithmetic Analyzer",
-   "category": "Systems",
-   "featured": true,
-   "tags": [
-    "8086",
-    "EMU8086",
-    "DOS interrupts"
-   ],
-   "summary": "32-bit add, subtract, multiply (64-bit result) and divide on the 8086 in EMU8086 assembly, with carry and borrow flag analysis and hex I/O."
-  },
-  "Operating-Systems-Linux-Tasks": {
-   "title": "Operating Systems: Linux Tasks",
-   "category": "Systems",
-   "tags": [
-    "Processes",
-    "IPC",
-    "Scheduling",
-    "System calls"
-   ],
-   "summary": "Operating Systems course assignments in C and Python, built and tested on Linux: processes, scheduling, IPC, threads and file handling."
-  },
-  "Smart-Line-Follower-and-Obstacle-Avoidance-Robot": {
-   "title": "Smart Line-Follower Robot",
-   "category": "Robotics",
-   "featured": true,
-   "tags": [
-    "ESP32",
-    "RTOS",
-    "IR sensors",
-    "Ultrasonic"
-   ],
-   "summary": "Autonomous ESP32 robot car with Bluetooth manual mode and an auto mode that follows lines, avoids obstacles and detects table edges, with priority-based behavior.",
-   "image": "img/robot.jpg"
-  },
-  "Parallel-Tic-Tac-Toe-Explorer": {
-   "title": "Parallel XO Explorer",
-   "category": "Systems",
-   "featured": true,
-   "tags": [
-    "Concurrency",
-    "Virtual threads",
-    "Swing"
-   ],
-   "summary": "Java tool that explores the whole Tic-Tac-Toe game tree and compares single thread, fixed thread pool and virtual threads, with a Swing GUI and live thread view."
-  },
-  "Arabic-English-Transformer-PR-Project-": {
-   "title": "Arabic to English Transformer",
-   "category": "AI",
-   "featured": true,
-   "tags": [
-    "PyTorch",
-    "Transformer",
-    "NMT"
-   ],
-   "summary": "Pattern Recognition final project: neural machine translation from Arabic to English with a Transformer encoder-decoder in PyTorch, with training and validation curves."
-  },
-  "Blood-Cell-Detection-CV": {
-   "title": "Blood Cell Detection",
-   "category": "AI",
-   "featured": true,
-   "tags": [
-    "OpenCV",
-    "Image processing",
-    "BCCD"
-   ],
-   "summary": "Detects and counts red and white blood cells in microscopy images with several OpenCV segmentation methods, compared against annotated BCCD ground truth."
-  },
-  "An-Intelligent-Connect-Four-Player": {
-   "title": "Connect 4: Harry Potter Edition",
-   "category": "AI",
-   "tags": [
-    "Minimax",
-    "Alpha-Beta",
-    "Flask"
-   ],
-   "summary": "AI course project: a themed Connect Four web game with Minimax and Alpha-Beta opponents on three difficulty levels (Flask and NumPy)."
-  },
-  "CS50AI-Projects": {
-   "title": "Harvard CS50AI Projects",
-   "category": "AI",
-   "tags": [
-    "Search",
-    "Machine learning",
-    "Optimization"
-   ],
-   "summary": "Graded submissions for Harvard's CS50 Introduction to Artificial Intelligence with Python, covering search, knowledge, learning and optimization."
-  },
-  "Computer-Network": {
-   "title": "University Campus Network Design",
-   "category": "Networking",
-   "tags": [
-    "Packet Tracer",
-    "VLSM",
-    "VLANs",
-    "RIP"
-   ],
-   "summary": "Scalable campus network for four buildings in Cisco Packet Tracer: VLSM subnetting, VLAN segmentation, RIP and static routing, and Telnet remote management."
-  },
-  "PL2-Course-Management-System-Java-GUI-": {
-   "title": "Course Management System",
-   "category": "Software",
-   "tags": [
-    "Java OOP",
-    "Swing/JavaFX",
-    "RBAC"
-   ],
-   "summary": "Java OOP course system with student and instructor roles, login and role-based permissions, and a graphical interface."
-  },
-  "Hospital-IT": {
-   "title": "Hospital Scheduling Web App",
-   "category": "Web",
-   "tags": [
-    "HTML",
-    "CSS",
-    "JavaScript"
-   ],
-   "summary": "Static web demo of a hospital system: doctor profiles, specialties and clinic appointment slots."
-  },
-  "movie-portal": {
-   "title": "Movie Portal",
-   "category": "Web",
-   "tags": [
-    "HTML",
-    "CSS",
-    "JavaScript"
-   ],
-   "summary": "Front-end movie portal prototype with login, registration, search, watchlist and subscription pages.",
-   "image": "img/movie-portal.jpg"
-  },
-  "IS-Course-Project": {
-   "title": "Python File and JSON Handler",
-   "category": "Software",
-   "tags": [
-    "Python",
-    "os",
-    "json"
-   ],
-   "summary": "Information Systems course project using the Python os and json modules to manage files, directories and structured data."
-  },
-  "birthday-cake-candles-python": {
-   "title": "Birthday Cake Candles",
-   "category": "Software",
-   "tags": [
-    "Python",
-    "Algorithms"
-   ],
-   "summary": "Finds the tallest candle height, how many share it, and whether the arrangement is symmetric."
+  "projects": {
+    "CPU-Pipeline-Simulator-Multi-Core-Cache-Coherence-": {
+      "title": "CPU Pipeline Simulator",
+      "category": "Systems",
+      "featured": true,
+      "tags": [
+        "5-stage pipeline",
+        "Cache",
+        "MSI coherence",
+        "GUI"
+      ],
+      "summary": "Educational CPU simulator with a 5-stage pipeline, hazard detection, branch handling, caches, 2 to 4 cores with MSI cache coherence, CLI tools and a GUI dashboard."
+    },
+    "8086-Live-32-Bit-Arithmetic-Analyzer": {
+      "title": "8086 32-Bit Arithmetic Analyzer",
+      "category": "Systems",
+      "featured": true,
+      "tags": [
+        "8086",
+        "EMU8086",
+        "DOS interrupts"
+      ],
+      "summary": "32-bit add, subtract, multiply (64-bit result) and divide on the 8086 in EMU8086 assembly, with carry and borrow flag analysis and hex I/O."
+    },
+    "Operating-Systems-Linux-Tasks": {
+      "title": "Operating Systems: Linux Tasks",
+      "category": "Systems",
+      "tags": [
+        "Processes",
+        "IPC",
+        "Scheduling",
+        "System calls"
+      ],
+      "summary": "Operating Systems course assignments in C and Python, built and tested on Linux: processes, scheduling, IPC, threads and file handling."
+    },
+    "Smart-Line-Follower-and-Obstacle-Avoidance-Robot": {
+      "title": "Smart Line-Follower Robot",
+      "category": "Robotics",
+      "featured": true,
+      "tags": [
+        "ESP32",
+        "RTOS",
+        "IR sensors",
+        "Ultrasonic"
+      ],
+      "summary": "Autonomous ESP32 robot car with Bluetooth manual mode and an auto mode that follows lines, avoids obstacles and detects table edges, with priority-based behavior.",
+      "image": "img/robot.jpg"
+    },
+    "Parallel-Tic-Tac-Toe-Explorer": {
+      "title": "Parallel XO Explorer",
+      "category": "Systems",
+      "featured": true,
+      "tags": [
+        "Concurrency",
+        "Virtual threads",
+        "Swing"
+      ],
+      "summary": "Java tool that explores the whole Tic-Tac-Toe game tree and compares single thread, fixed thread pool and virtual threads, with a Swing GUI and live thread view."
+    },
+    "Arabic-English-Transformer-PR-Project-": {
+      "title": "Arabic to English Transformer",
+      "category": "AI",
+      "featured": true,
+      "tags": [
+        "PyTorch",
+        "Transformer",
+        "NMT"
+      ],
+      "summary": "Pattern Recognition final project: neural machine translation from Arabic to English with a Transformer encoder-decoder in PyTorch, with training and validation curves."
+    },
+    "Blood-Cell-Detection-CV": {
+      "title": "Blood Cell Detection",
+      "category": "AI",
+      "featured": true,
+      "tags": [
+        "OpenCV",
+        "Image processing",
+        "BCCD"
+      ],
+      "summary": "Detects and counts red and white blood cells in microscopy images with several OpenCV segmentation methods, compared against annotated BCCD ground truth."
+    },
+    "An-Intelligent-Connect-Four-Player": {
+      "title": "Connect 4: Harry Potter Edition",
+      "category": "AI",
+      "tags": [
+        "Minimax",
+        "Alpha-Beta",
+        "Flask"
+      ],
+      "summary": "AI course project: a themed Connect Four web game with Minimax and Alpha-Beta opponents on three difficulty levels (Flask and NumPy)."
+    },
+    "CS50AI-Projects": {
+      "title": "Harvard CS50AI Projects",
+      "category": "AI",
+      "tags": [
+        "Search",
+        "Machine learning",
+        "Optimization"
+      ],
+      "summary": "Graded submissions for Harvard's CS50 Introduction to Artificial Intelligence with Python, covering search, knowledge, learning and optimization."
+    },
+    "Computer-Network": {
+      "title": "University Campus Network Design",
+      "category": "Networking",
+      "tags": [
+        "Packet Tracer",
+        "VLSM",
+        "VLANs",
+        "RIP"
+      ],
+      "summary": "Scalable campus network for four buildings in Cisco Packet Tracer: VLSM subnetting, VLAN segmentation, RIP and static routing, and Telnet remote management."
+    },
+    "PL2-Course-Management-System-Java-GUI-": {
+      "title": "Course Management System",
+      "category": "Software",
+      "tags": [
+        "Java OOP",
+        "Swing/JavaFX",
+        "RBAC"
+      ],
+      "summary": "Java OOP course system with student and instructor roles, login and role-based permissions, and a graphical interface."
+    },
+    "Hospital-IT": {
+      "title": "Hospital Scheduling Web App",
+      "category": "Web",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "summary": "Static web demo of a hospital system: doctor profiles, specialties and clinic appointment slots."
+    },
+    "movie-portal": {
+      "title": "Movie Portal",
+      "category": "Web",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "summary": "Front-end movie portal prototype with login, registration, search, watchlist and subscription pages.",
+      "image": "img/movie-portal.jpg"
+    },
+    "IS-Course-Project": {
+      "title": "Python File and JSON Handler",
+      "category": "Software",
+      "tags": [
+        "Python",
+        "os",
+        "json"
+      ],
+      "summary": "Information Systems course project using the Python os and json modules to manage files, directories and structured data."
+    },
+    "birthday-cake-candles-python": {
+      "title": "Birthday Cake Candles",
+      "category": "Software",
+      "tags": [
+        "Python",
+        "Algorithms"
+      ],
+      "summary": "Finds the tallest candle height, how many share it, and whether the arrangement is symmetric."
+    },
+    "Marsad": {
+      "title": "Marsad (مرصد)",
+      "category": "Security",
+      "featured": true,
+      "tags": [
+        "FastAPI",
+        "LangGraph",
+        "Docker"
+      ],
+      "summary": "Defensive security-review workspace for project files. Runs 100 checks on HTML, ZIP, HAR and JSON snapshots, and produces bilingual Arabic and English reports with PDF and SARIF export."
+    }
   }
- }
 }
