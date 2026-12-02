@@ -74,10 +74,10 @@ def banner(name, role_lines, tag):
 
 # ---------------- section headers ----------------
 def header(num, title):
-    w, h = 1000, 64
+    w, h = 560, 64
     body = (f'<rect width="{w}" height="{h}" fill="{BG}" rx="12"/><rect x="0" y="0" width="{w}" height="{h}" rx="12" fill="url(#g)"/>'
             f'<rect x="18" y="16" width="40" height="32" rx="8" fill="{OR}"/><text x="38" y="39" font-size="17" font-weight="800" text-anchor="middle" fill="#1a0d00" {MONO}>{num}</text>'
-            f'<text x="76" y="42" font-size="28" font-weight="800" fill="#e8f4ff" {SANS}>{esc(title)}</text>'
+            f'<text x="76" y="42" font-size="30" font-weight="800" fill="#e8f4ff" {SANS}>{esc(title)}</text>'
             f'<rect x="0" y="60" width="{w}" height="3" fill="{LINE}"/><rect x="0" y="60" width="140" height="3" fill="{OR}"><animate attributeName="x" values="-140;{w}" dur="4s" repeatCount="indefinite"/></rect>'
             f'<circle cx="{w-30}" cy="32" r="5" fill="{GR}"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>')
     return svg(w, h, body, f'<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0d1830"/><stop offset="1" stop-color="#070b12"/></linearGradient>')
