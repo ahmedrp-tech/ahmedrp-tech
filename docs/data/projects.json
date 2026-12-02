@@ -1,0 +1,424 @@
+{
+  "profile": {
+    "login": "ahmedrp-tech",
+    "name": "Ahmed Sameh Ibrahim",
+    "headline": "Robotics Engineering student",
+    "tagline": "Low-level and systems enthusiast: 8086, operating systems, CPU pipelines. Python, C, Assembly, Linux.",
+    "location": "Cairo, Egypt",
+    "email": "ahmedadisameh20@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ahmed-sameh-b36990341",
+    "interests": [
+      "Operating systems",
+      "CPU pipelines and cache coherence",
+      "AI with Python",
+      "Embedded robotics"
+    ],
+    "tools": [
+      "Linux",
+      "Bash",
+      "Git",
+      "GCC",
+      "Make"
+    ],
+    "learning": "Linux systems programming and computer architecture",
+    "certificates": [
+      {
+        "title": "Harvard CS50's Introduction to AI with Python",
+        "note": "Graded submissions in the CS50AI-Projects repo",
+        "url": "https://github.com/ahmedrp-tech/CS50AI-Projects"
+      }
+    ],
+    "avatar": "https://avatars.githubusercontent.com/u/223122166?v=4",
+    "followers": 4,
+    "public_repos": 17,
+    "bio": "Robotics Engineering student | Low-level & systems enthusiast (8086, OS, CPU pipeline) | Python, C, Assembly, Linux",
+    "url": "https://github.com/ahmedrp-tech",
+    "since": "2025"
+  },
+  "projects": [
+    {
+      "name": "CPU-Pipeline-Simulator-Multi-Core-Cache-Coherence-",
+      "title": "CPU Pipeline Simulator",
+      "summary": "Educational CPU simulator with a 5-stage pipeline, hazard detection, branch handling, caches, 2 to 4 cores with MSI cache coherence, CLI tools and a GUI dashboard.",
+      "category": "Systems",
+      "tags": [
+        "5-stage pipeline",
+        "Cache",
+        "MSI coherence",
+        "GUI"
+      ],
+      "featured": true,
+      "language": "Python",
+      "languages": {
+        "Python": 101898
+      },
+      "url": "https://github.com/ahmedrp-tech/CPU-Pipeline-Simulator-Multi-Core-Cache-Coherence-",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T14:34:37Z",
+      "curated": true
+    },
+    {
+      "name": "8086-Live-32-Bit-Arithmetic-Analyzer",
+      "title": "8086 32-Bit Arithmetic Analyzer",
+      "summary": "32-bit add, subtract, multiply (64-bit result) and divide on the 8086 in EMU8086 assembly, with carry and borrow flag analysis and hex I/O.",
+      "category": "Systems",
+      "tags": [
+        "8086",
+        "EMU8086",
+        "DOS interrupts"
+      ],
+      "featured": true,
+      "language": "Assembly",
+      "languages": {
+        "Assembly": 12304
+      },
+      "url": "https://github.com/ahmedrp-tech/8086-Live-32-Bit-Arithmetic-Analyzer",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T15:26:29Z",
+      "curated": true
+    },
+    {
+      "name": "Smart-Line-Follower-and-Obstacle-Avoidance-Robot",
+      "title": "Smart Line-Follower Robot",
+      "summary": "Autonomous ESP32 robot car with Bluetooth manual mode and an auto mode that follows lines, avoids obstacles and detects table edges, with priority-based behavior.",
+      "category": "Robotics",
+      "tags": [
+        "ESP32",
+        "RTOS",
+        "IR sensors",
+        "Ultrasonic"
+      ],
+      "featured": true,
+      "language": "C",
+      "languages": {
+        "C": 7678
+      },
+      "url": "https://github.com/ahmedrp-tech/Smart-Line-Follower-and-Obstacle-Avoidance-Robot",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-02-01T19:34:09Z",
+      "curated": true
+    },
+    {
+      "name": "Parallel-Tic-Tac-Toe-Explorer",
+      "title": "Parallel XO Explorer",
+      "summary": "Java tool that explores the whole Tic-Tac-Toe game tree and compares single thread, fixed thread pool and virtual threads, with a Swing GUI and live thread view.",
+      "category": "Systems",
+      "tags": [
+        "Concurrency",
+        "Virtual threads",
+        "Swing"
+      ],
+      "featured": true,
+      "language": "Java",
+      "languages": {
+        "Java": 19613
+      },
+      "url": "https://github.com/ahmedrp-tech/Parallel-Tic-Tac-Toe-Explorer",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-08-18T03:59:39Z",
+      "curated": true
+    },
+    {
+      "name": "Arabic-English-Transformer-PR-Project-",
+      "title": "Arabic to English Transformer",
+      "summary": "Pattern Recognition final project: neural machine translation from Arabic to English with a Transformer encoder-decoder in PyTorch, with training and validation curves.",
+      "category": "AI",
+      "tags": [
+        "PyTorch",
+        "Transformer",
+        "NMT"
+      ],
+      "featured": true,
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 184766
+      },
+      "url": "https://github.com/ahmedrp-tech/Arabic-English-Transformer-PR-Project-",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T15:55:35Z",
+      "curated": true
+    },
+    {
+      "name": "Blood-Cell-Detection-CV",
+      "title": "Blood Cell Detection",
+      "summary": "Detects and counts red and white blood cells in microscopy images with several OpenCV segmentation methods, compared against annotated BCCD ground truth.",
+      "category": "AI",
+      "tags": [
+        "OpenCV",
+        "Image processing",
+        "BCCD"
+      ],
+      "featured": true,
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 34447
+      },
+      "url": "https://github.com/ahmedrp-tech/Blood-Cell-Detection-CV",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-08-18T03:39:38Z",
+      "curated": true
+    },
+    {
+      "name": "Operating-Systems-Linux-Tasks",
+      "title": "Operating Systems: Linux Tasks",
+      "summary": "Operating Systems course assignments in C and Python, built and tested on Linux: processes, scheduling, IPC, threads and file handling.",
+      "category": "Systems",
+      "tags": [
+        "Processes",
+        "IPC",
+        "Scheduling",
+        "System calls"
+      ],
+      "featured": false,
+      "language": "C",
+      "languages": {
+        "C": 9275,
+        "Python": 5979
+      },
+      "url": "https://github.com/ahmedrp-tech/Operating-Systems-Linux-Tasks",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T15:34:05Z",
+      "curated": true
+    },
+    {
+      "name": "An-Intelligent-Connect-Four-Player",
+      "title": "Connect 4: Harry Potter Edition",
+      "summary": "AI course project: a themed Connect Four web game with Minimax and Alpha-Beta opponents on three difficulty levels (Flask and NumPy).",
+      "category": "AI",
+      "tags": [
+        "Minimax",
+        "Alpha-Beta",
+        "Flask"
+      ],
+      "featured": false,
+      "language": null,
+      "languages": {
+        "Python": 13154,
+        "JavaScript": 6908,
+        "CSS": 5729,
+        "HTML": 4892
+      },
+      "url": "https://github.com/ahmedrp-tech/An-Intelligent-Connect-Four-Player",
+      "homepage": null,
+      "stars": 0,
+      "fork": true,
+      "pushed_at": "2026-02-02T00:38:22Z",
+      "curated": true
+    },
+    {
+      "name": "CS50AI-Projects",
+      "title": "Harvard CS50AI Projects",
+      "summary": "Graded submissions for Harvard's CS50 Introduction to Artificial Intelligence with Python, covering search, knowledge, learning and optimization.",
+      "category": "AI",
+      "tags": [
+        "Search",
+        "Machine learning",
+        "Optimization"
+      ],
+      "featured": false,
+      "language": null,
+      "languages": {},
+      "url": "https://github.com/ahmedrp-tech/CS50AI-Projects",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T17:15:21Z",
+      "curated": true
+    },
+    {
+      "name": "Computer-Network",
+      "title": "University Campus Network Design",
+      "summary": "Scalable campus network for four buildings in Cisco Packet Tracer: VLSM subnetting, VLAN segmentation, RIP and static routing, and Telnet remote management.",
+      "category": "Networking",
+      "tags": [
+        "Packet Tracer",
+        "VLSM",
+        "VLANs",
+        "RIP"
+      ],
+      "featured": false,
+      "language": null,
+      "languages": {},
+      "url": "https://github.com/ahmedrp-tech/Computer-Network",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T17:44:24Z",
+      "curated": true
+    },
+    {
+      "name": "PL2-Course-Management-System-Java-GUI-",
+      "title": "Course Management System",
+      "summary": "Java OOP course system with student and instructor roles, login and role-based permissions, and a graphical interface.",
+      "category": "Software",
+      "tags": [
+        "Java OOP",
+        "Swing/JavaFX",
+        "RBAC"
+      ],
+      "featured": false,
+      "language": "Java",
+      "languages": {
+        "Java": 36380
+      },
+      "url": "https://github.com/ahmedrp-tech/PL2-Course-Management-System-Java-GUI-",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-02-01T19:40:42Z",
+      "curated": true
+    },
+    {
+      "name": "Hospital-IT",
+      "title": "Hospital Scheduling Web App",
+      "summary": "Static web demo of a hospital system: doctor profiles, specialties and clinic appointment slots.",
+      "category": "Web",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "featured": false,
+      "language": "HTML",
+      "languages": {
+        "HTML": 199588,
+        "CSS": 5442,
+        "JavaScript": 5425
+      },
+      "url": "https://github.com/ahmedrp-tech/Hospital-IT",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T17:33:05Z",
+      "curated": true
+    },
+    {
+      "name": "movie-portal",
+      "title": "Movie Portal",
+      "summary": "Front-end movie portal prototype with login, registration, search, watchlist and subscription pages.",
+      "category": "Web",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "featured": false,
+      "language": "HTML",
+      "languages": {
+        "HTML": 83050,
+        "JavaScript": 7919,
+        "CSS": 3346
+      },
+      "url": "https://github.com/ahmedrp-tech/movie-portal",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T17:22:22Z",
+      "curated": true
+    },
+    {
+      "name": "IS-Course-Project",
+      "title": "Python File and JSON Handler",
+      "summary": "Information Systems course project using the Python os and json modules to manage files, directories and structured data.",
+      "category": "Software",
+      "tags": [
+        "Python",
+        "os",
+        "json"
+      ],
+      "featured": false,
+      "language": "Python",
+      "languages": {
+        "Python": 10205
+      },
+      "url": "https://github.com/ahmedrp-tech/IS-Course-Project",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T17:25:27Z",
+      "curated": true
+    },
+    {
+      "name": "birthday-cake-candles-python",
+      "title": "Birthday Cake Candles",
+      "summary": "Finds the tallest candle height, how many share it, and whether the arrangement is symmetric.",
+      "category": "Software",
+      "tags": [
+        "Python",
+        "Algorithms"
+      ],
+      "featured": false,
+      "language": "Python",
+      "languages": {
+        "Python": 1239
+      },
+      "url": "https://github.com/ahmedrp-tech/birthday-cake-candles-python",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T14:16:00Z",
+      "curated": true
+    }
+  ],
+  "languages": [
+    {
+      "name": "Python",
+      "repos": 5,
+      "pct": 23.8
+    },
+    {
+      "name": "JavaScript",
+      "repos": 3,
+      "pct": 14.3
+    },
+    {
+      "name": "CSS",
+      "repos": 3,
+      "pct": 14.3
+    },
+    {
+      "name": "HTML",
+      "repos": 3,
+      "pct": 14.3
+    },
+    {
+      "name": "Java",
+      "repos": 2,
+      "pct": 9.5
+    },
+    {
+      "name": "Jupyter Notebook",
+      "repos": 2,
+      "pct": 9.5
+    },
+    {
+      "name": "C",
+      "repos": 2,
+      "pct": 9.5
+    },
+    {
+      "name": "Assembly",
+      "repos": 1,
+      "pct": 4.8
+    }
+  ],
+  "excluded": [
+    "ahmedrp-tech",
+    "todo-list",
+    "ahmedrp-tech.github.io"
+  ]
+}

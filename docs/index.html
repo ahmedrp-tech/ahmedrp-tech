@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmed Sameh Ibrahim | Robotics Engineering student, systems and AI projects</title>
+<meta name="description" content="Portfolio of Ahmed Sameh Ibrahim: Robotics Engineering student interested in low-level systems, operating systems, CPU architecture, embedded robotics and AI with Python.">
+<meta property="og:title" content="Ahmed Sameh Ibrahim, Portfolio">
+<meta property="og:description" content="Systems, embedded robotics and AI projects.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="logo" href="#top">&lt;ahmed/&gt;</a>
+  <nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="hero-text reveal">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1 id="name">Ahmed Sameh Ibrahim</h1>
+      <p class="typed-line"><span id="typed"></span><span class="caret"></span></p>
+      <p class="lead" id="tagline"></p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" id="gh-link" href="https://github.com/ahmedrp-tech" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" id="li-link" href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <ul class="stats" id="stats"></ul>
+    </div>
+    <div class="hero-card reveal" aria-hidden="true">
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i><span>cpu_sim.log</span></div>
+        <pre id="term"></pre>
+      </div>
+      <img id="avatar" alt="Ahmed's GitHub avatar" width="96" height="96">
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <h2>About</h2>
+    <div class="about-grid">
+      <p id="about-text"></p>
+      <div class="panel">
+        <h3>Interests</h3><ul class="chips" id="interests"></ul>
+        <h3>Currently learning</h3><p id="learning"></p>
+        <h3>Location</h3><p id="location"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="reveal">Projects</h2>
+    <p class="sub reveal">Pulled live from my public GitHub repositories. New repos show up here automatically.</p>
+    <div class="filters reveal" id="filters" role="tablist"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h2>Skills</h2>
+    <p class="sub">Languages by number of public repositories that use them.</p>
+    <div class="bars" id="bars"></div>
+    <h3>Tools</h3><ul class="chips" id="tools"></ul>
+    <div id="certs"></div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Contact</h2>
+    <p class="sub">Get in touch about projects, collaboration, or systems and robotics.</p>
+    <div class="cta">
+      <a class="btn primary" id="mail-link" href="#">Email me</a>
+      <a class="btn" id="li-link2" href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/ahmedrp-tech" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+<footer>Built from my public GitHub data and regenerated automatically. <span id="updated"></span></footer>
+<script src="app.js"></script>
+</body>
+</html>
