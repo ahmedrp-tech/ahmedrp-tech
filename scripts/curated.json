@@ -292,7 +292,7 @@
         "LangGraph",
         "Docker"
       ],
-      "summary": "Defensive security-review workspace for project files. Runs 100 checks on HTML, ZIP, HAR and JSON snapshots, and produces bilingual Arabic and English reports with PDF and SARIF export."
+      "summary": "Defensive security-review workspace for project files. Runs 100 checks on HTML, ZIP, HAR and JSON snapshots, and produces English reports with PDF and SARIF export."
     }
   }
 }
