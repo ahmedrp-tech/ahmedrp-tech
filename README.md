@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=7C9CFF&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Ahmed+Sameh;Robotics+Engineering+student;Low-level+%26+systems+enthusiast;8086+%7C+OS+%7C+CPU+pipelines" alt="Typing intro" />
 
-**Low-level and systems enthusiast: 8086, operating systems, CPU pipelines. Python, C, Assembly, Linux.**
+**Robotics Engineering student at Helwan University who loves low-level systems, embedded robotics and AI. Python, C, Assembly, Linux.**
 
 [![Portfolio](https://img.shields.io/badge/Live_portfolio-open-7C9CFF?style=for-the-badge)](https://ahmedrp-tech.github.io/ahmedrp-tech/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-sameh-b36990341) [![Email](https://img.shields.io/badge/Email-write_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedadisameh20@gmail.com)
 
@@ -12,14 +12,33 @@
 
 ## About
 
-- Robotics Engineering student based in Cairo, Egypt
-- Interested in Operating systems, CPU pipelines and cache coherence, AI with Python, Embedded robotics
-- I like turning course assignments into reusable tools and simulators
-- Currently learning: Linux systems programming and computer architecture
+I'm a Robotics and Embedded Systems student at Helwan University with a strong background in Python, C and Linux. I like understanding how things work from the bottom up: from 8086 assembly and CPU pipelines to microcontrollers and ROS-based robots.
 
-## Tech
+I turn course assignments into real tools: an ESP32 line-following robot, a multi-core CPU simulator with MSI cache coherence, a Transformer that translates Arabic to English, and more. I focus on automation, system design and careful troubleshooting.
 
-`Python` `JavaScript` `CSS` `HTML` `Java` `Jupyter Notebook` `C` `Assembly` `Linux` `Bash` `Git` `GCC` `Make`
+Based in Cairo, Egypt. Currently learning: Linux systems programming and computer architecture.
+
+## Education
+
+- **Robotics Engineering**, Helwan University (Jan 2023 - Present). Focus: robotics, embedded systems and automation. Skills: C, C++, Python, Linux, ROS, microcontrollers.
+
+## Experience
+
+- **Machine Learning Member**, IEEE (Jan 2024 - Feb 2024). Applied machine learning concepts to practical tasks and mini-projects, with data analysis and basic model building in Python, working in a technical team.
+
+[**Download my CV (PDF)**](https://ahmedrp-tech.github.io/ahmedrp-tech/Ahmed-Sameh-CV.pdf)
+
+## Skills
+
+**Programming:** `Python` `C` `C++` `Java (OOP)` `Assembly (8086)` `HTML / CSS / JavaScript`
+
+**Robotics and embedded:** `Microcontrollers (ESP32)` `ROS` `Sensors and basic electronics` `Automation systems` `Schematics and circuit diagrams` `AutoCAD (basic)`
+
+**Systems:** `Linux` `Operating systems` `Computer architecture` `CPU pipelines and caches`
+
+**Ways of working:** `Problem solving` `System design` `Troubleshooting` `Analytical thinking`
+
+**Languages:** Arabic (Native), English (Proficient)
 
 <!-- LANGS:START -->
 | Language | Used in |
@@ -69,9 +88,10 @@
 </details>
 <!-- PROJECTS:END -->
 
-## Learning
+## Certificates
 
-- [Harvard CS50's Introduction to AI with Python](https://github.com/ahmedrp-tech/CS50AI-Projects)
+- [CS50's Introduction to AI with Python (Harvard)](https://certificates.cs50.io/f31dd1e9-a02e-4ff5-a3a3-f90ca87bf5e7) (August 2025)
+- Python, ITI (Maharat Tech) (March 2026)
 
 ## Contact
 

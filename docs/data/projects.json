@@ -2,16 +2,17 @@
   "profile": {
     "login": "ahmedrp-tech",
     "name": "Ahmed Sameh Ibrahim",
-    "headline": "Robotics Engineering student",
-    "tagline": "Low-level and systems enthusiast: 8086, operating systems, CPU pipelines. Python, C, Assembly, Linux.",
+    "headline": "Robotics and Embedded Systems student",
+    "tagline": "Robotics Engineering student at Helwan University who loves low-level systems, embedded robotics and AI. Python, C, Assembly, Linux.",
     "location": "Cairo, Egypt",
     "email": "ahmedadisameh20@gmail.com",
     "linkedin": "https://www.linkedin.com/in/ahmed-sameh-b36990341",
     "interests": [
       "Operating systems",
-      "CPU pipelines and cache coherence",
+      "CPU architecture",
+      "Embedded robotics",
       "AI with Python",
-      "Embedded robotics"
+      "Automation"
     ],
     "tools": [
       "Linux",
@@ -23,11 +24,97 @@
     "learning": "Linux systems programming and computer architecture",
     "certificates": [
       {
-        "title": "Harvard CS50's Introduction to AI with Python",
-        "note": "Graded submissions in the CS50AI-Projects repo",
-        "url": "https://github.com/ahmedrp-tech/CS50AI-Projects"
+        "title": "CS50's Introduction to AI with Python (Harvard)",
+        "note": "August 2025",
+        "url": "https://certificates.cs50.io/f31dd1e9-a02e-4ff5-a3a3-f90ca87bf5e7"
+      },
+      {
+        "title": "Python, ITI (Maharat Tech)",
+        "note": "March 2026",
+        "url": ""
       }
     ],
+    "about": [
+      "I'm a Robotics and Embedded Systems student at Helwan University with a strong background in Python, C and Linux. I like understanding how things work from the bottom up: from 8086 assembly and CPU pipelines to microcontrollers and ROS-based robots.",
+      "I turn course assignments into real tools: an ESP32 line-following robot, a multi-core CPU simulator with MSI cache coherence, a Transformer that translates Arabic to English, and more. I focus on automation, system design and careful troubleshooting."
+    ],
+    "highlights": [
+      "Familiar with schematics and circuit diagrams",
+      "Basic AutoCAD",
+      "Understanding of automation systems",
+      "Strong troubleshooting skills"
+    ],
+    "education": [
+      {
+        "school": "Helwan University",
+        "place": "Cairo, Egypt",
+        "degree": "Robotics Engineering",
+        "period": "Jan 2023 - Present",
+        "detail": "Focus: robotics, embedded systems and automation. Skills: C, C++, Python, Linux, ROS, microcontrollers."
+      }
+    ],
+    "experience": [
+      {
+        "role": "Machine Learning Member",
+        "org": "IEEE",
+        "period": "Jan 2024 - Feb 2024",
+        "detail": "Applied machine learning concepts to practical tasks and mini-projects, with data analysis and basic model building in Python, working in a technical team."
+      }
+    ],
+    "skill_groups": [
+      {
+        "name": "Programming",
+        "items": [
+          "Python",
+          "C",
+          "C++",
+          "Java (OOP)",
+          "Assembly (8086)",
+          "HTML / CSS / JavaScript"
+        ]
+      },
+      {
+        "name": "Robotics and embedded",
+        "items": [
+          "Microcontrollers (ESP32)",
+          "ROS",
+          "Sensors and basic electronics",
+          "Automation systems",
+          "Schematics and circuit diagrams",
+          "AutoCAD (basic)"
+        ]
+      },
+      {
+        "name": "Systems",
+        "items": [
+          "Linux",
+          "Operating systems",
+          "Computer architecture",
+          "CPU pipelines and caches"
+        ]
+      },
+      {
+        "name": "Ways of working",
+        "items": [
+          "Problem solving",
+          "System design",
+          "Troubleshooting",
+          "Analytical thinking"
+        ]
+      }
+    ],
+    "languages_spoken": [
+      {
+        "name": "Arabic",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Proficient"
+      }
+    ],
+    "photo": "img/ahmed.jpg",
+    "cv": "Ahmed-Sameh-CV.pdf",
     "avatar": "https://avatars.githubusercontent.com/u/223122166?v=4",
     "followers": 4,
     "public_repos": 17,
@@ -57,6 +144,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T14:34:37Z",
+      "image": null,
       "curated": true
     },
     {
@@ -79,6 +167,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T15:26:29Z",
+      "image": null,
       "curated": true
     },
     {
@@ -102,6 +191,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-02-01T19:34:09Z",
+      "image": "img/robot.jpg",
       "curated": true
     },
     {
@@ -124,6 +214,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-08-18T03:59:39Z",
+      "image": null,
       "curated": true
     },
     {
@@ -146,6 +237,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T15:55:35Z",
+      "image": null,
       "curated": true
     },
     {
@@ -168,6 +260,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-08-18T03:39:38Z",
+      "image": null,
       "curated": true
     },
     {
@@ -192,6 +285,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T15:34:05Z",
+      "image": null,
       "curated": true
     },
     {
@@ -217,6 +311,7 @@
       "stars": 0,
       "fork": true,
       "pushed_at": "2026-02-02T00:38:22Z",
+      "image": null,
       "curated": true
     },
     {
@@ -237,6 +332,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T17:15:21Z",
+      "image": null,
       "curated": true
     },
     {
@@ -258,6 +354,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T17:44:24Z",
+      "image": null,
       "curated": true
     },
     {
@@ -280,6 +377,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-02-01T19:40:42Z",
+      "image": null,
       "curated": true
     },
     {
@@ -304,6 +402,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T17:33:05Z",
+      "image": null,
       "curated": true
     },
     {
@@ -328,6 +427,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T17:22:22Z",
+      "image": "img/movie-portal.jpg",
       "curated": true
     },
     {
@@ -350,6 +450,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T17:25:27Z",
+      "image": null,
       "curated": true
     },
     {
@@ -371,6 +472,7 @@
       "stars": 0,
       "fork": false,
       "pushed_at": "2026-01-21T14:16:00Z",
+      "image": null,
       "curated": true
     }
   ],

@@ -22,6 +22,20 @@ def guess_category(lang, topics):
     if lang in ("HTML", "JavaScript", "TypeScript", "CSS"): return "Web"
     return "Software"
 
+import re
+def readme_image(name):
+    """First real screenshot in the repo README (skips badges), for repos without a curated image."""
+    try:
+        req = urllib.request.Request(f"https://raw.githubusercontent.com/{LOGIN}/{name}/HEAD/README.md", headers={"User-Agent": "portfolio-generator"})
+        txt = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
+    except Exception:
+        return None
+    for m in re.finditer(r'<img[^>]+src="([^"]+)"|!\[[^\]]*\]\((\S+?)\)', txt):
+        u = m.group(1) or m.group(2)
+        if u.startswith("http") and not any(b in u for b in ("shields.io", "badge", "typing-svg", "img.shields", "githubusercontent.com/u/")):
+            return u
+    return None
+
 repos, page = [], 1
 while True:
     chunk = api(f"/users/{LOGIN}/repos?type=owner&per_page=100&page={page}&sort=pushed")
@@ -52,6 +66,7 @@ for r in repos:
         "stars": r["stargazers_count"],
         "fork": r["fork"],
         "pushed_at": r["pushed_at"],
+        "image": c.get("image") or readme_image(r["name"]),
         "curated": bool(c),
     })
 order = list(cur["projects"].keys())
@@ -73,12 +88,18 @@ site = f"https://{LOGIN}.github.io/{LOGIN}/"
 L = []
 L.append(f'<div align="center">\n\n## 🌐 [View my full portfolio → {site.replace("https://","")}]({site})\n\n<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=7C9CFF&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Ahmed+Sameh;Robotics+Engineering+student;Low-level+%26+systems+enthusiast;8086+%7C+OS+%7C+CPU+pipelines" alt="Typing intro" />\n\n**{P["tagline"]}**\n\n[![Portfolio](https://img.shields.io/badge/Live_portfolio-open-7C9CFF?style=for-the-badge)]({site}) [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]({P["linkedin"]}) [![Email](https://img.shields.io/badge/Email-write_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:{P["email"]})\n\n</div>\n')
 L.append("## About\n")
-L.append(f"- Robotics Engineering student based in {P['location']}")
-L.append("- Interested in " + ", ".join(P["interests"]))
-L.append(f"- I like turning course assignments into reusable tools and simulators")
-L.append(f"- Currently learning: {P['learning']}\n")
-L.append("## Tech\n")
-L.append(" ".join(f"`{l['name']}`" for l in langs[:8]) + " " + " ".join(f"`{t}`" for t in P["tools"]) + "\n")
+for para in P["about"]: L.append(para + "\n")
+L.append(f"Based in {P['location']}. Currently learning: {P['learning']}.\n")
+L.append("## Education\n")
+for e in P["education"]: L.append(f"- **{e['degree']}**, {e['school']} ({e['period']}). {e['detail']}")
+L.append("")
+L.append("## Experience\n")
+for e in P["experience"]: L.append(f"- **{e['role']}**, {e['org']} ({e['period']}). {e['detail']}")
+L.append("")
+L.append(f"[**Download my CV (PDF)**]({site}{P['cv']})\n")
+L.append("## Skills\n")
+for sg in P["skill_groups"]: L.append(f"**{sg['name']}:** " + " ".join(f"`{i}`" for i in sg["items"]) + "\n")
+L.append("**Languages:** " + ", ".join(f"{x['name']} ({x['level']})" for x in P["languages_spoken"]) + "\n")
 L.append("<!-- LANGS:START -->")
 L.append("| Language | Used in |\n|---|---|")
 for l in langs[:8]:
@@ -97,8 +118,8 @@ for p in projects:
 L.append("\n</details>")
 L.append("<!-- PROJECTS:END -->\n")
 if P.get("certificates"):
-    L.append("## Learning\n")
-    for c in P["certificates"]: L.append(f"- [{c['title']}]({c['url']})")
+    L.append("## Certificates\n")
+    for c in P["certificates"]: L.append(f"- [{c['title']}]({c['url']}) ({c['note']})" if c["url"] else f"- {c['title']} ({c['note']})")
     L.append("")
 L.append("## Contact\n")
 L.append(f"- Email: {P['email']}\n- LinkedIn: {P['linkedin']}\n- Portfolio: {site}\n")
