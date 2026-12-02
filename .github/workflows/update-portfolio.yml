@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/update-portfolio.yml"]
+    paths: ["scripts/**", "assets/covers/**", ".github/workflows/update-portfolio.yml"]
 permissions:
   contents: write
 concurrency:
@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md docs/data/projects.json
+          git add README.md docs/data/projects.json assets
           if git diff --cached --quiet -- . ':(exclude)README.md'; then
             echo "No data change"; git diff --cached --quiet || git commit -m "chore: refresh portfolio" && git push || true
           else

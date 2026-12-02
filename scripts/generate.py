@@ -2,7 +2,7 @@
 """Regenerates docs/data/projects.json and README.md from the owner's PUBLIC GitHub repos.
 Run by .github/workflows/update-portfolio.yml. Repos not in curated.json are added
 automatically using their GitHub description, language and topics."""
-import json, os, sys, urllib.request, datetime, pathlib
+import sys, json, os, urllib.request, datetime, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 cur = json.loads((ROOT / "scripts/curated.json").read_text(encoding="utf-8"))
@@ -83,46 +83,79 @@ data = {"profile": {**P, "avatar": u.get("avatar_url"), "followers": u.get("foll
 (ROOT / "docs/data").mkdir(parents=True, exist_ok=True)
 (ROOT / "docs/data/projects.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-# ---------- README ----------
+# ---------- README + self-hosted SVG assets ----------
+sys.path.insert(0, str(ROOT / "scripts"))
+import svgs
 site = f"https://{LOGIN}.github.io/{LOGIN}/"
+A = ROOT / "assets"
+cvfile = f"{site}{P['cv']}"
+svgs.W(A / "banner.svg", svgs.banner(P["name"], ["Robotics Engineering student", "Embedded systems + ESP32", "8086 | OS | CPU pipelines", "Python, C, Assembly, Linux"], "Helwan University  |  Cairo, Egypt"))
+for num, key, title in [("01", "about", "About"), ("02", "journey", "Journey"), ("03", "skills", "Skills"), ("04", "projects", "Projects"), ("05", "stats", "GitHub stats"), ("06", "contact", "Contact")]:
+    svgs.W(A / f"h-{key}.svg", svgs.header(num, title))
+svgs.W(A / "btn-portfolio.svg", svgs.button("Live portfolio", svgs.OR))
+svgs.W(A / "btn-cv.svg", svgs.button("Download CV", svgs.CY))
+svgs.W(A / "btn-linkedin.svg", svgs.button("LinkedIn", "#0a66c2", "#ffffff"))
+svgs.W(A / "btn-email.svg", svgs.button("Email me", svgs.GR))
+svgs.W(A / "btn-github.svg", svgs.button("GitHub", "#8fa0c4", filled=False))
+svgs.W(A / "skills.svg", svgs.skills(P["skill_groups"]))
+svgs.W(A / "stats.svg", svgs.stats([("PUBLIC REPOS", len(projects), svgs.CY), ("LANGUAGES", len(langs), svgs.OR), ("FOLLOWERS", u.get("followers", 0), svgs.GR),
+                                    ("STARS", sum(p["stars"] for p in projects), "#a78bfa"), ("SINCE", (u.get("created_at") or "")[:4], svgs.CY), ("FEATURED", len([p for p in projects if p["featured"]]), svgs.OR)], langs))
+hm = svgs.contributions(LOGIN, TOKEN)
+if hm: svgs.W(A / "contributions.svg", svgs.heatmap(*hm))
+have_hm = (A / "contributions.svg").exists()
+
+def cover_src(p):
+    img = p.get("image")
+    if img and img.startswith("img/"): return "docs/" + img
+    cp = A / "covers" / f"{p['name']}.svg"
+    if cp.exists():
+        svgs.W(A / "cards" / f"{p['name']}.svg", svgs.card_wrap(cp.read_text(encoding="utf-8"), "CONCEPT PREVIEW"))
+    else:
+        svgs.W(A / "cards" / f"{p['name']}.svg", svgs.generic_card(p["title"], p["category"], p["language"]))
+    return f"assets/cards/{p['name']}.svg"
+def card(p):
+    tags = " ".join(f"<code>{t}</code>" for t in (p["tags"] or [])[:3])
+    return (f'<td width="33%" valign="top"><a href="{p["url"]}"><img src="{cover_src(p)}" alt="{p["title"]}" width="100%"></a><br>'
+            f'<b><a href="{p["url"]}">{p["title"]}</a></b><br><sub>{p["category"]}{" | " + p["language"] if p["language"] else ""}</sub><br>'
+            f'<sub>{p["summary"]}</sub><br>{tags}</td>')
+def grid(ps):
+    rows = []
+    for i in range(0, len(ps), 3):
+        row = ps[i:i + 3]; row += [None] * (3 - len(row))
+        rows.append("<tr>" + "".join(card(p) if p else '<td width="33%"></td>' for p in row) + "</tr>")
+    return "<table>" + "".join(rows) + "</table>"
+
+def img(f, alt, w=None): return f'<img src="assets/{f}" alt="{alt}"' + (f' width="{w}"' if w else "") + ">"
+def link(href, f, alt): return f'<a href="{href}">{img(f, alt)}</a>'
 L = []
-L.append(f'<div align="center">\n\n## 🌐 [View my full portfolio → {site.replace("https://","")}]({site})\n\n<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=7C9CFF&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Ahmed+Sameh;Robotics+Engineering+student;Low-level+%26+systems+enthusiast;8086+%7C+OS+%7C+CPU+pipelines" alt="Typing intro" />\n\n**{P["tagline"]}**\n\n[![Portfolio](https://img.shields.io/badge/Live_portfolio-open-7C9CFF?style=for-the-badge)]({site}) [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]({P["linkedin"]}) [![Email](https://img.shields.io/badge/Email-write_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:{P["email"]})\n\n</div>\n')
-L.append("## About\n")
+L.append(f'<div align="center">\n\n{img("banner.svg", "Ahmed Sameh Ibrahim, Robotics Engineering student", "100%")}\n\n'
+         f'{link(site, "btn-portfolio.svg", "Live portfolio")} {link(cvfile, "btn-cv.svg", "Download CV")} {link(P["linkedin"], "btn-linkedin.svg", "LinkedIn")} '
+         f'{link("mailto:" + P["email"], "btn-email.svg", "Email me")} {link("https://github.com/" + LOGIN, "btn-github.svg", "GitHub")}\n\n'
+         f'<sub>{P["tagline"]}</sub>\n\n</div>\n')
+L.append(img("h-about.svg", "About", "100%") + "\n")
 for para in P["about"]: L.append(para + "\n")
-L.append(f"Based in {P['location']}. Currently learning: {P['learning']}.\n")
-L.append("## Education\n")
-for e in P["education"]: L.append(f"- **{e['degree']}**, {e['school']} ({e['period']}). {e['detail']}")
-L.append("")
-L.append("## Experience\n")
-for e in P["experience"]: L.append(f"- **{e['role']}**, {e['org']} ({e['period']}). {e['detail']}")
-L.append("")
-L.append(f"[**Download my CV (PDF)**]({site}{P['cv']})\n")
-L.append("## Skills\n")
-for sg in P["skill_groups"]: L.append(f"**{sg['name']}:** " + " ".join(f"`{i}`" for i in sg["items"]) + "\n")
-L.append("**Languages:** " + ", ".join(f"{x['name']} ({x['level']})" for x in P["languages_spoken"]) + "\n")
-L.append("<!-- LANGS:START -->")
-L.append("| Language | Used in |\n|---|---|")
-for l in langs[:8]:
-    L.append(f"| {l['name']} | {'█' * l['repos']} {l['repos']} repo{'s' if l['repos']!=1 else ''} |")
-L.append("<!-- LANGS:END -->\n")
-L.append("## Featured projects\n")
+L.append(f"**Based in** {P['location']}  |  **Currently learning:** {P['learning']}\n")
+L.append(img("h-journey.svg", "Journey", "100%") + "\n")
+for e in P["education"]: L.append(f"- 🎓 **{e['degree']}**, {e['school']} ({e['period']}). {e['detail']}")
+for e in P["experience"]: L.append(f"- 💼 **{e['role']}**, {e['org']} ({e['period']}). {e['detail']}")
+for c in P.get("certificates") or []: L.append(f"- 🏅 [{c['title']}]({c['url']}) ({c['note']})" if c["url"] else f"- 🏅 {c['title']} ({c['note']})")
+L.append(f"\n[**Download my CV (PDF)**]({cvfile})\n")
+L.append(img("h-skills.svg", "Skills", "100%") + "\n")
+L.append(f'<div align="center">{img("skills.svg", "Skills and tools", "100%")}</div>\n')
+L.append("**Spoken languages:** " + ", ".join(f"{x['name']} ({x['level']})" for x in P["languages_spoken"]) + "\n")
+L.append(img("h-projects.svg", "Projects", "100%") + "\n")
+L.append("<sub>Covers marked CONCEPT PREVIEW or AUTO COVER are illustrative mockups, not real screenshots. New repos are added automatically.</sub>\n")
 L.append("<!-- PROJECTS:START -->")
 feat = [p for p in projects if p["featured"]]
-L.append("| Project | What it is | Stack |\n|---|---|---|")
-for p in feat:
-    L.append(f"| [**{p['title']}**]({p['url']}) | {p['summary']} | {p['language'] or ''} |")
-L.append("\n<details><summary>All projects (" + str(len(projects)) + ")</summary>\n")
-L.append("| Project | Category | Summary |\n|---|---|---|")
-for p in projects:
-    L.append(f"| [{p['title']}]({p['url']}) | {p['category']} | {p['summary']} |")
-L.append("\n</details>")
+rest = [p for p in projects if not p["featured"]]
+L.append(grid(feat) + "\n")
+if rest:
+    L.append(f"<details><summary><b>More projects ({len(rest)})</b></summary>\n\n" + grid(rest) + "\n\n</details>")
 L.append("<!-- PROJECTS:END -->\n")
-if P.get("certificates"):
-    L.append("## Certificates\n")
-    for c in P["certificates"]: L.append(f"- [{c['title']}]({c['url']}) ({c['note']})" if c["url"] else f"- {c['title']} ({c['note']})")
-    L.append("")
-L.append("## Contact\n")
-L.append(f"- Email: {P['email']}\n- LinkedIn: {P['linkedin']}\n- Portfolio: {site}\n")
-L.append(f"<sub>This page and the [portfolio site]({site}) are regenerated automatically from my public repositories by a GitHub Action (see `scripts/generate.py`). Last update: {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d')} UTC.</sub>\n")
+L.append(img("h-stats.svg", "GitHub stats", "100%") + "\n")
+L.append(f'<div align="center">{img("stats.svg", "GitHub stats", "100%")}' + (f'<br>{img("contributions.svg", "Contribution graph", "100%")}' if have_hm else "") + "</div>\n")
+L.append(img("h-contact.svg", "Contact", "100%") + "\n")
+L.append(f'<div align="center">\n\n{link("mailto:" + P["email"], "btn-email.svg", "Email me")} {link(P["linkedin"], "btn-linkedin.svg", "LinkedIn")} {link(site, "btn-portfolio.svg", "Live portfolio")}\n\n'
+         f'<sub>Generated automatically from my public repositories by a GitHub Action (scripts/generate.py). Last update: {datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")} UTC.</sub>\n\n</div>\n')
 (ROOT / "README.md").write_text("\n".join(L), encoding="utf-8")
 print(f"{len(projects)} projects, {len(langs)} languages")
