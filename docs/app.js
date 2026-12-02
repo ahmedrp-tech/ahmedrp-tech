@@ -16,7 +16,7 @@ try{
 $("#tagline").textContent=P.tagline||"";
 $("#li-link").href=$("#li-link2").href=P.linkedin||"#";
 $("#mail-link").href="mailto:"+(P.email||"");
-$("#avatar").src=P.photo||P.avatar;if(P.cv){document.querySelectorAll("a[href='Ahmed-Sameh-CV.pdf']").forEach(a=>a.href=P.cv)}
+$("#avatar").src=(P.photo||P.avatar)+"?v=2";if(P.cv){document.querySelectorAll("a[href='Ahmed-Sameh-CV.pdf']").forEach(a=>a.href=P.cv)}
 $("#about-text").innerHTML=(P.about||[]).map(t=>`<p>${t}</p>`).join("");$("#highlights").innerHTML=(P.highlights||[]).map(i=>`<li>${i}</li>`).join("");$("#spoken").textContent=(P.languages_spoken||[]).map(x=>x.name+" ("+x.level+")").join(", ");
 $("#timeline").innerHTML=(P.education||[]).map(e=>`<div class="tl"><div class="when">${e.period}</div><h3>${e.degree}</h3><div class="org">${e.school}, ${e.place}</div><p>${e.detail}</p></div>`).join("")+(P.experience||[]).map(e=>`<div class="tl exp"><div class="when">${e.period}</div><h3>${e.role}</h3><div class="org">${e.org}</div><p>${e.detail}</p></div>`).join("");
 $("#learning").textContent=P.learning||"";
