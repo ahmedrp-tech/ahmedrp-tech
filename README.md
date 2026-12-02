@@ -1,5 +1,7 @@
 <div align="center">
 
+## 🌐 [View my full portfolio → ahmedrp-tech.github.io/ahmedrp-tech/](https://ahmedrp-tech.github.io/ahmedrp-tech/)
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=7C9CFF&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Ahmed+Sameh;Robotics+Engineering+student;Low-level+%26+systems+enthusiast;8086+%7C+OS+%7C+CPU+pipelines" alt="Typing intro" />
 
 **Low-level and systems enthusiast: 8086, operating systems, CPU pipelines. Python, C, Assembly, Linux.**
