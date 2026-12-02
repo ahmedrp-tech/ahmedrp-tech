@@ -29,7 +29,7 @@
 | Java | ██ 2 repos |
 | Jupyter Notebook | ██ 2 repos |
 | C | ██ 2 repos |
-| Assembly | █ 1 repos |
+| Assembly | █ 1 repo |
 <!-- LANGS:END -->
 
 ## Featured projects
