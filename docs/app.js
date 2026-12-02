@@ -19,30 +19,25 @@ $("#mail-link").href="mailto:"+(P.email||"");
 $("#avatar").src=P.photo||P.avatar;if(P.cv){document.querySelectorAll("a[href='Ahmed-Sameh-CV.pdf']").forEach(a=>a.href=P.cv)}
 $("#about-text").innerHTML=(P.about||[]).map(t=>`<p>${t}</p>`).join("");$("#highlights").innerHTML=(P.highlights||[]).map(i=>`<li>${i}</li>`).join("");$("#spoken").textContent=(P.languages_spoken||[]).map(x=>x.name+" ("+x.level+")").join(", ");
 $("#timeline").innerHTML=(P.education||[]).map(e=>`<div class="tl"><div class="when">${e.period}</div><h3>${e.degree}</h3><div class="org">${e.school}, ${e.place}</div><p>${e.detail}</p></div>`).join("")+(P.experience||[]).map(e=>`<div class="tl exp"><div class="when">${e.period}</div><h3>${e.role}</h3><div class="org">${e.org}</div><p>${e.detail}</p></div>`).join("");
-$("#location").textContent=P.location||"";$("#learning").textContent=P.learning||"";
+$("#learning").textContent=P.learning||"";
 $("#interests").innerHTML=(P.interests||[]).map(i=>`<li>${i}</li>`).join("");
 $("#skillgroups").innerHTML=(P.skill_groups||[]).map(g=>`<div class="panel"><h3>${g.name}</h3><ul class="chips">${g.items.map(i=>`<li>${i}</li>`).join("")}</ul></div>`).join("");
-if((P.certificates||[]).length)$("#certs").innerHTML=`<div class="panel cert"><h3>Certificates</h3>`+P.certificates.map(c=>`<p>${c.url?`<a href="${c.url}" target="_blank" rel="noopener">${c.title}</a>`:c.title}<br><span style="color:var(--mute);font-size:13px">${c.note||""}</span></p>`).join("")+`</div>`;
+if((P.certificates||[]).length)$("#certs").classList.add("cert");$("#certs").innerHTML=`<h3>Certificates</h3>`+P.certificates.map(c=>`<p>${c.url?`<a href="${c.url}" target="_blank" rel="noopener">${c.title}</a>`:c.title}<br><span style="color:var(--mute);font-size:13px">${c.note||""}</span></p>`).join("");
 // stats
 const cats=new Set(data.projects.map(p=>p.category));
-const stats=[[data.projects.length,"projects"],[(data.languages||[]).length,"languages"],[cats.size,"areas"]];
-$("#stats").innerHTML=stats.map(([n,l])=>`<li><b data-n="${n}">0</b><span>${l}</span></li>`).join("");
-document.querySelectorAll("[data-n]").forEach(el=>{const n=+el.dataset.n;let i=0;const t=setInterval(()=>{i++;el.textContent=i;if(i>=n)clearInterval(t)},60)});
+const stats=[[data.projects.length,"public projects"],[(data.languages||[]).length,"languages"],[cats.size,"focus areas"],[data.projects.filter(p=>p.featured).length,"flagship builds"]];
+$("#metrics").innerHTML=stats.map(([n,l])=>`<li><b data-n="${n}">0</b><span>${l}</span></li>`).join("");
+document.querySelectorAll("[data-n]").forEach(el=>{const n=+el.dataset.n;let i=0;const t=setInterval(()=>{i++;el.textContent=i;if(i>=n)clearInterval(t)},70)});
 // typed line
-const phrases=["Robotics Engineering student","Low-level & systems enthusiast","8086 | OS | CPU pipelines","Python, C, Assembly, Linux"];
+const phrases=["Robotics Engineering student","ESP32 | sensors | automation","8086 | OS | CPU pipelines","Python, C, Assembly, Linux"];
 let pi=0,ci=0,del=false;const ty=$("#typed");
 (function tick(){const w=phrases[pi];ci+=del?-1:1;ty.textContent=w.slice(0,ci);let d=del?35:70;
  if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;pi=(pi+1)%phrases.length;d=300}setTimeout(tick,d)})();
-// terminal
-const lines=[["p","$ ./cpu_sim --cores 2 --cache small"],["","loading core0: loop.asm"],["","loading core1: memory_heavy.asm"],["ok","[IF][ID][EX][MEM][WB] pipeline ready"],["st","hazard: load-use -> stall +1"],["st","branch mispredict -> flush"],["ok","MSI: core1 write -> core0 line INVALID"],["ok","done: timeline and stats written"],["p","$ _"]];
-const term=$("#term");let li=0;
-(function nextLine(){if(li>=lines.length){setTimeout(()=>{term.innerHTML="";li=0;nextLine()},3500);return}
- const [c,t]=lines[li++];const s=document.createElement("div");s.className=c;s.textContent=t;term.appendChild(s);setTimeout(nextLine,650)})();
 // projects
 const order=["All",...[...cats].sort()];
 $("#filters").innerHTML=order.map((c,i)=>`<button role="tab" class="${i?"":"on"}" data-c="${c}">${c}</button>`).join("");
 const esc=s=>String(s||"").replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
-const CAT={Systems:["#4f46e5","#06b6d4"],AI:["#a855f7","#ec4899"],Robotics:["#f97316","#eab308"],Networking:["#0ea5e9","#22c55e"],Web:["#14b8a6","#3b82f6"],Software:["#6366f1","#8b5cf6"],New:["#7c9cff","#5eead4"]};
+const CAT={Systems:["#0b3a8a","#06b6d4"],AI:["#3b1d8a","#a78bfa"],Robotics:["#7a2e00","#ff7a1a"],Networking:["#064e4b","#38f9d7"],Web:["#0b3a6b","#38bdf8"],Software:["#1b2a5c","#6d8bff"],New:["#1b2a5c","#38f9d7"]};
 const GLYPH={
 Systems:'<rect x="150" y="45" width="100" height="70" rx="8" fill="none" stroke="#fff" stroke-width="3"/><rect x="172" y="62" width="56" height="36" rx="4" fill="rgba(255,255,255,.35)"/>'+[0,1,2,3].map(i=>`<path d="M${162+i*25} 45v-14M${162+i*25} 115v14" stroke="#fff" stroke-width="3"/>`).join("")+'<path d="M40 150h60M300 150h60M40 164h40M320 164h40" stroke="rgba(255,255,255,.5)" stroke-width="3"/>',
 AI:[[90,60],[90,100],[90,140],[200,45],[200,85],[200,125],[200,160],[310,80],[310,120]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="9" fill="#fff"/>`).join("")+[[90,60,200,85],[90,100,200,45],[90,100,200,125],[90,140,200,160],[90,60,200,125],[200,45,310,80],[200,85,310,120],[200,125,310,80],[200,160,310,120]].map(([a,b,c,d])=>`<path d="M${a} ${b}L${c} ${d}" stroke="rgba(255,255,255,.45)" stroke-width="2"/>`).join(""),
@@ -53,10 +48,10 @@ Software:'<path d="M150 60L100 100l50 40M250 60l50 40-50 40M222 52l-44 96" fill=
 GLYPH.New=GLYPH.Software;
 const SYS2=['<g fill="rgba(255,255,255,.9)">'+[0,1,2,3].map(i=>`<rect x="${70+i*65}" y="70" width="52" height="60" rx="6" fill="${i==1?"#fff":"rgba(255,255,255,.35)"}"/>`).join("")+'</g><path d="M96 150h210M96 166h150" stroke="rgba(255,255,255,.55)" stroke-width="4"/><text x="200" y="108" fill="#fff" font-size="20" text-anchor="middle" font-family="monospace" opacity=".0">x</text>','<g stroke="#fff" stroke-width="4" stroke-linecap="round">'+[50,80,110,140,170].map((y,i)=>`<path d="M60 ${y}h${120+i*30}" opacity="${.9-i*.12}"/><circle cx="${190+i*30}" cy="${y}" r="7" fill="#fff"/>`).join("")+'</g>'];
 window.cover=cover;function cover(p){const [a,b]=CAT[p.category]||CAT.New;const id="g"+Math.abs([...p.name].reduce((h,c)=>(h*31+c.charCodeAt(0))|0,7));
- const hv=Math.abs([...p.name].reduce((h,c)=>(h*17+c.charCodeAt(0))|0,3));const hue=(hv%90)-45;return `<svg style="filter:hue-rotate(${hue}deg)" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(p.title)} cover"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="200" fill="url(#${id})"/><g opacity=".14"><circle cx="360" cy="30" r="90" fill="#fff"/><circle cx="20" cy="190" r="70" fill="#fff"/></g>${p.category==='Systems'&&hv%3?SYS2[hv%3-1]:(GLYPH[p.category]||GLYPH.Software)}</svg>`}
+ const hv=Math.abs([...p.name].reduce((h,c)=>(h*17+c.charCodeAt(0))|0,3));const hue=(hv%30)-15;return `<svg style="filter:hue-rotate(${hue}deg)" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(p.title)} cover"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="200" fill="url(#${id})"/><g opacity=".14"><circle cx="360" cy="30" r="90" fill="#fff"/><circle cx="20" cy="190" r="70" fill="#fff"/></g><g opacity=".08" stroke="#fff"><path d="M0 40h400M0 80h400M0 120h400M0 160h400M80 0v200M160 0v200M240 0v200M320 0v200"/></g>${p.category==='Systems'&&hv%3?SYS2[hv%3-1]:(GLYPH[p.category]||GLYPH.Software)}</svg>`}
 
 $("#grid").innerHTML=data.projects.map((p,i)=>`<a class="card" href="${esc(p.url)}" target="_blank" rel="noopener" data-c="${esc(p.category)}" style="animation-delay:${i*70}ms">
- <div class="cover">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.title)} screenshot" loading="lazy" onerror="this.parentNode.innerHTML=cover(JSON.parse(decodeURIComponent('${encodeURIComponent(JSON.stringify({name:p.name,title:p.title,category:p.category}))}')))">`:cover(p)}</div>
+ <div class="cover">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.title)} screenshot" loading="lazy" onerror="this.parentNode.innerHTML='<span class=ill>illustration</span>'+cover(JSON.parse(decodeURIComponent('${encodeURIComponent(JSON.stringify({name:p.name,title:p.title,category:p.category}))}')))">`:cover(p)+'<span class="ill">illustration</span>'}</div>
  <div class="meta"><span>${p.language?`<span class="dot" style="background:${COL[p.language]||"#7c9cff"}"></span>${esc(p.language)}`:esc(p.category)}</span><span>${p.isNew?'<span class="badge new">new</span> ':""}${p.featured?'<span class="badge">featured</span>':esc(p.category)}</span></div>
  <h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p>
  <div class="tags">${(p.tags||[]).slice(0,4).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></a>`).join("");
@@ -78,7 +73,20 @@ const cv=$("#bg"),cx=cv.getContext("2d");let W,H,pts=[];
 function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;pts=Array.from({length:Math.min(70,Math.floor(W*H/22000))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))}
 size();addEventListener("resize",size);
 if(!matchMedia("(prefers-reduced-motion:reduce)").matches)(function draw(){cx.clearRect(0,0,W,H);
- pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;cx.fillStyle="#7c9cff";cx.fillRect(p.x,p.y,2,2)});
- for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const d=Math.hypot(pts[i].x-pts[j].x,pts[i].y-pts[j].y);if(d<130){cx.strokeStyle=`rgba(124,156,255,${.22*(1-d/130)})`;cx.beginPath();cx.moveTo(pts[i].x,pts[i].y);cx.lineTo(pts[j].x,pts[j].y);cx.stroke()}}
+ pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;cx.fillStyle="#38f9d7";cx.fillRect(p.x,p.y,2,2)});
+ for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const d=Math.hypot(pts[i].x-pts[j].x,pts[i].y-pts[j].y);if(d<130){cx.strokeStyle=`rgba(56,189,248,${.2*(1-d/130)})`;cx.beginPath();cx.moveTo(pts[i].x,pts[i].y);cx.lineTo(pts[j].x,pts[j].y);cx.stroke()}}
  requestAnimationFrame(draw)})();
+
+// robot eyes follow the cursor
+const eyes=[$("#eyeL"),$("#eyeR")],rb=$("#robot");
+addEventListener("pointermove",e=>{const r=rb.getBoundingClientRect(),cxr=r.left+r.width/2,cyr=r.top+r.height*.35,dx=Math.max(-1,Math.min(1,(e.clientX-cxr)/300)),dy=Math.max(-1,Math.min(1,(e.clientY-cyr)/300));
+ eyes.forEach((el,i)=>el.setAttribute("transform",`translate(${dx*5},${dy*4})`))});
+// scroll progress + rover
+const rover=$("#rover");let st;
+function onScroll(){const m=document.documentElement.scrollHeight-innerHeight,p=m>0?scrollY/m:0;$("#progress").style.width=p*100+"%";
+ rover.style.left=(p*(innerWidth-70))+"px";rover.classList.add("run");clearTimeout(st);st=setTimeout(()=>rover.classList.remove("run"),180)}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+// mobile menu
+$("#burger").addEventListener("click",()=>{const o=$("#menu").classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)});
+$("#menu").addEventListener("click",e=>{if(e.target.tagName==="A")$("#menu").classList.remove("open")});
 })();

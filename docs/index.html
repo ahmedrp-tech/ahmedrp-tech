@@ -3,79 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ahmed Sameh Ibrahim | Robotics Engineering student, systems and AI projects</title>
-<meta name="description" content="Portfolio of Ahmed Sameh Ibrahim: Robotics Engineering student interested in low-level systems, operating systems, CPU architecture, embedded robotics and AI with Python.">
-<meta property="og:title" content="Ahmed Sameh Ibrahim, Portfolio">
-<meta property="og:description" content="Systems, embedded robotics and AI projects.">
+<title>Ahmed Sameh Ibrahim | Robotics Engineering student</title>
+<meta name="description" content="Portfolio of Ahmed Sameh Ibrahim: Robotics and Embedded Systems student. ESP32 robots, CPU simulators, operating systems and AI projects.">
+<meta name="theme-color" content="#070b12">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="grid-bg" aria-hidden="true"></div>
 <canvas id="bg" aria-hidden="true"></canvas>
+<div class="progress" id="progress" aria-hidden="true"></div>
 <header class="nav">
-  <a class="logo" href="#top">&lt;ahmed/&gt;</a>
-  <nav><a href="#about">About</a><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <a class="logo" href="#top"><span class="prompt">~/</span>ahmedrp-tech<span class="caret"></span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="menu"><a href="#about">About</a><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="nav-cv" href="Ahmed-Sameh-CV.pdf" target="_blank" rel="noopener">CV</a></nav>
 </header>
+
 <main id="top">
   <section class="hero">
-    <div class="hero-text reveal">
-      <p class="eyebrow">Hello, I'm</p>
+    <div class="hero-text">
+      <p class="status"><span class="led"></span> Robotics &amp; Embedded Systems student</p>
       <h1 id="name">Ahmed Sameh Ibrahim</h1>
-      <p class="typed-line"><span id="typed"></span><span class="caret"></span></p>
+      <p class="typed-line"><span class="slash">&gt;</span> <span id="typed"></span><span class="caret"></span></p>
       <p class="lead" id="tagline"></p>
       <div class="cta">
         <a class="btn primary" href="#projects">View projects</a>
         <a class="btn" id="cv-link" href="Ahmed-Sameh-CV.pdf" target="_blank" rel="noopener">Download CV</a>
-        <a class="btn" id="gh-link" href="https://github.com/ahmedrp-tech" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" id="li-link" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/ahmedrp-tech" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" id="li-link" href="#" target="_blank" rel="noopener">LinkedIn</a>
       </div>
-      <ul class="stats" id="stats"></ul>
     </div>
-    <div class="hero-card reveal">
-      <div class="photo"><div class="ring"></div><img id="avatar" alt="Portrait of Ahmed Sameh Ibrahim" width="300" height="300"></div>
-      <div class="term" aria-hidden="true">
-        <div class="term-bar"><i></i><i></i><i></i><span>cpu_sim.log</span></div>
-        <pre id="term"></pre>
+    <div class="hero-visual">
+      <div class="hud">
+        <i class="c k1"></i><i class="c k2"></i><i class="c k3"></i><i class="c k4"></i>
+        <div class="photo"><div class="ring"></div><img id="avatar" alt="Portrait of Ahmed Sameh Ibrahim" width="300" height="300"></div>
+        <div class="readout"><span>ID</span><b>ahmedrp-tech</b><span>LOC</span><b>Cairo, EG</b><span>MODE</span><b class="ok">building</b></div>
       </div>
+      <svg id="robot" class="robot" viewBox="0 0 180 220" aria-label="Animated robot mascot" role="img">
+        <g class="r-float">
+          <line x1="90" y1="14" x2="90" y2="36" stroke="#6b7a99" stroke-width="4"/>
+          <circle class="r-ant" cx="90" cy="10" r="7" fill="#ff7a1a"/>
+          <rect x="40" y="36" width="100" height="72" rx="20" fill="#16203a" stroke="#38bdf8" stroke-width="3"/>
+          <rect x="52" y="50" width="76" height="44" rx="12" fill="#0a1020"/>
+          <g class="r-eyes"><ellipse class="r-eye" id="eyeL" cx="73" cy="72" rx="9" ry="10" fill="#38f9d7"/><ellipse class="r-eye" id="eyeR" cx="107" cy="72" rx="9" ry="10" fill="#38f9d7"/></g>
+          <path d="M78 88q12 7 24 0" stroke="#38f9d7" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+          <rect x="52" y="112" width="76" height="62" rx="14" fill="#16203a" stroke="#38bdf8" stroke-width="3"/>
+          <circle class="r-light" cx="72" cy="134" r="6" fill="#ff7a1a"/><circle class="r-light l2" cx="90" cy="134" r="6" fill="#38f9d7"/><circle class="r-light l3" cx="108" cy="134" r="6" fill="#a78bfa"/>
+          <rect x="68" y="150" width="44" height="10" rx="5" fill="#0a1020"/>
+          <g class="r-arm-l"><rect x="22" y="116" width="26" height="12" rx="6" fill="#2a3a63"/><circle cx="22" cy="122" r="9" fill="#38bdf8"/></g>
+          <g class="r-arm-r"><rect x="132" y="116" width="26" height="12" rx="6" fill="#2a3a63"/><circle cx="158" cy="122" r="9" fill="#38bdf8"/></g>
+          <rect x="62" y="176" width="20" height="26" rx="6" fill="#2a3a63"/><rect x="98" y="176" width="20" height="26" rx="6" fill="#2a3a63"/>
+          <rect x="54" y="200" width="36" height="12" rx="6" fill="#38bdf8"/><rect x="90" y="200" width="36" height="12" rx="6" fill="#38bdf8"/>
+        </g>
+      </svg>
     </div>
   </section>
 
+  <ul class="metrics reveal" id="metrics"></ul>
+
   <section id="about" class="reveal">
-    <h2>About</h2>
+    <div class="sec-head"><span>01</span><h2>About</h2></div>
     <div class="about-grid">
       <div id="about-text" class="about-text"></div>
-      <div class="panel">
-        <h3>Interests</h3><ul class="chips" id="interests"></ul>
+      <div class="panel hudp">
+        <h3>Focus</h3><ul class="chips" id="interests"></ul>
         <h3>Strengths</h3><ul class="ticks" id="highlights"></ul>
-        <h3>Currently learning</h3><p id="learning"></p>
-        <h3>Location</h3><p id="location"></p>
+        <h3>Now learning</h3><p id="learning"></p>
         <h3>Languages</h3><p id="spoken"></p>
       </div>
     </div>
   </section>
 
   <section id="journey" class="reveal">
-    <h2>Journey</h2>
-    <div class="timeline" id="timeline"></div>
-    <div class="cv-box"><div><b>Want the full details?</b><br><span>My CV as a PDF.</span></div><a class="btn primary" href="Ahmed-Sameh-CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></div>
+    <div class="sec-head"><span>02</span><h2>Journey</h2></div>
+    <div class="journey-grid">
+      <div class="timeline" id="timeline"></div>
+      <div class="side">
+        <div class="panel hudp" id="certs"></div>
+        <div class="cv-box"><div><b>Full details</b><br><span>CV as a PDF</span></div><a class="btn primary" href="Ahmed-Sameh-CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
+      </div>
+    </div>
   </section>
 
   <section id="projects">
-    <h2 class="reveal">Projects</h2>
-    <p class="sub reveal">Pulled live from my public GitHub repositories. New repos show up here automatically.</p>
+    <div class="sec-head reveal"><span>03</span><h2>Projects</h2></div>
+    <p class="sub reveal">Pulled from my public GitHub repositories. New repos appear here automatically. Covers marked "illustration" are generated art, not screenshots.</p>
     <div class="filters reveal" id="filters" role="tablist"></div>
     <div class="grid" id="grid"></div>
   </section>
 
   <section id="skills" class="reveal">
-    <h2>Skills</h2>
+    <div class="sec-head"><span>04</span><h2>Skills</h2></div>
     <div class="skillgroups" id="skillgroups"></div>
-    <h3>Languages in my public repositories</h3>
+    <h3 class="sub-h">Languages across my public repositories</h3>
     <div class="bars" id="bars"></div>
-    <div id="certs"></div>
   </section>
 
   <section id="contact" class="reveal">
-    <h2>Contact</h2>
+    <div class="sec-head"><span>05</span><h2>Contact</h2></div>
     <p class="sub">Get in touch about projects, collaboration, or systems and robotics.</p>
     <div class="cta">
       <a class="btn primary" id="mail-link" href="#">Email me</a>
@@ -85,7 +109,11 @@
     </div>
   </section>
 </main>
-<footer>Built from my public GitHub data and regenerated automatically. <span id="updated"></span></footer>
+<div class="rover-track" aria-hidden="true">
+  <svg id="rover" class="rover" viewBox="0 0 90 46"><rect x="8" y="12" width="64" height="20" rx="6" fill="#ff7a1a"/><rect x="48" y="4" width="22" height="12" rx="3" fill="#16203a" stroke="#38bdf8" stroke-width="2"/><circle class="wheel" cx="22" cy="36" r="9" fill="#0a1020" stroke="#38f9d7" stroke-width="3"/><circle class="wheel" cx="58" cy="36" r="9" fill="#0a1020" stroke="#38f9d7" stroke-width="3"/><path class="spoke" d="M22 28v16M14 36h16M58 28v16M50 36h16" stroke="#38f9d7" stroke-width="2"/><rect x="72" y="16" width="12" height="6" rx="3" fill="#38f9d7"/></svg>
+  <div class="track-line"></div>
+</div>
+<footer>Built from my public GitHub data and regenerated automatically.</footer>
 <script src="app.js"></script>
 </body>
 </html>
