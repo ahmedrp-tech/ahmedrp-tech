@@ -265,7 +265,7 @@
     },
     {
       "name": "Marsad",
-      "title": "Marsad (مرصد)",
+      "title": "Marsad",
       "summary": "Defensive security-review workspace for project files. Runs 100 checks on HTML, ZIP, HAR and JSON snapshots, and produces bilingual Arabic and English reports with PDF and SARIF export.",
       "category": "Security",
       "tags": [
@@ -283,7 +283,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-12-02T21:49:01Z",
+      "pushed_at": "2026-12-02T21:53:55Z",
       "image": null,
       "curated": true
     },
