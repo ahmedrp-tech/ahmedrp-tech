@@ -51,7 +51,7 @@ window.cover=cover;function cover(p){const [a,b]=CAT[p.category]||CAT.New;const 
  const hv=Math.abs([...p.name].reduce((h,c)=>(h*17+c.charCodeAt(0))|0,3));const hue=(hv%30)-15;return `<svg style="filter:hue-rotate(${hue}deg)" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(p.title)} cover"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="200" fill="url(#${id})"/><g opacity=".14"><circle cx="360" cy="30" r="90" fill="#fff"/><circle cx="20" cy="190" r="70" fill="#fff"/></g><g opacity=".08" stroke="#fff"><path d="M0 40h400M0 80h400M0 120h400M0 160h400M80 0v200M160 0v200M240 0v200M320 0v200"/></g>${p.category==='Systems'&&hv%3?SYS2[hv%3-1]:(GLYPH[p.category]||GLYPH.Software)}</svg>`}
 
 $("#grid").innerHTML=data.projects.map((p,i)=>`<a class="card" href="${esc(p.url)}" target="_blank" rel="noopener" data-c="${esc(p.category)}" style="animation-delay:${i*70}ms">
- <div class="cover">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.title)} screenshot" loading="lazy" onerror="this.parentNode.innerHTML='<span class=ill>illustration</span>'+cover(JSON.parse(decodeURIComponent('${encodeURIComponent(JSON.stringify({name:p.name,title:p.title,category:p.category}))}')))">`:cover(p)+'<span class="ill">illustration</span>'}</div>
+ <div class="cover">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.title)} screenshot" loading="lazy" onerror="this.parentNode.innerHTML='<span class=ill>illustration</span>'+cover(JSON.parse(decodeURIComponent('${encodeURIComponent(JSON.stringify({name:p.name,title:p.title,category:p.category}))}')))">`:(window.CONCEPT&&CONCEPT(p.name)?CONCEPT(p.name)+'<span class="ill">concept preview</span>':cover(p)+'<span class="ill">illustration</span>')}</div>
  <div class="meta"><span>${p.language?`<span class="dot" style="background:${COL[p.language]||"#7c9cff"}"></span>${esc(p.language)}`:esc(p.category)}</span><span>${p.isNew?'<span class="badge new">new</span> ':""}${p.featured?'<span class="badge">featured</span>':esc(p.category)}</span></div>
  <h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p>
  <div class="tags">${(p.tags||[]).slice(0,4).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></a>`).join("");
@@ -68,15 +68,23 @@ $("#bars").innerHTML=(data.languages||[]).map(l=>`<div class="bar"><span>${esc(l
 // reveal
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll(".fill").forEach(f=>f.style.width=f.dataset.w+"%");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-// particle network background
-const cv=$("#bg"),cx=cv.getContext("2d");let W,H,pts=[];
-function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;pts=Array.from({length:Math.min(70,Math.floor(W*H/22000))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))}
-size();addEventListener("resize",size);
+// circuit-board background: faint traces with data pulses travelling along them
+const cv=$("#bg"),cx=cv.getContext("2d");let W,H,traces=[],pulses=[];
+function build(){W=cv.width=innerWidth;H=cv.height=innerHeight;traces=[];pulses=[];const g=60;
+ for(let i=0;i<Math.max(8,Math.floor(W/110));i++){let x=Math.floor(Math.random()*W/g)*g,y=Math.floor(Math.random()*H/g)*g,pts=[[x,y]],dir=Math.random()<.5;
+  for(let k=0;k<6;k++){const len=g*(1+Math.floor(Math.random()*3))*(Math.random()<.5?1:-1);if(dir)x+=len;else y+=len;dir=!dir;pts.push([x,y])}
+  traces.push(pts);pulses.push({t:Math.random(),s:.0015+Math.random()*.002,i:traces.length-1})}}
+build();addEventListener("resize",build);
+function pos(pts,t){const seg=pts.length-1,f=t*seg,i=Math.min(seg-1,Math.floor(f)),u=f-i;return[pts[i][0]+(pts[i+1][0]-pts[i][0])*u,pts[i][1]+(pts[i+1][1]-pts[i][1])*u]}
 if(!matchMedia("(prefers-reduced-motion:reduce)").matches)(function draw(){cx.clearRect(0,0,W,H);
- pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;cx.fillStyle="#38f9d7";cx.fillRect(p.x,p.y,2,2)});
- for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const d=Math.hypot(pts[i].x-pts[j].x,pts[i].y-pts[j].y);if(d<130){cx.strokeStyle=`rgba(56,189,248,${.2*(1-d/130)})`;cx.beginPath();cx.moveTo(pts[i].x,pts[i].y);cx.lineTo(pts[j].x,pts[j].y);cx.stroke()}}
+ cx.lineWidth=1.2;traces.forEach(pts=>{cx.strokeStyle="rgba(56,189,248,.11)";cx.beginPath();pts.forEach((p,i)=>i?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1]));cx.stroke();
+  cx.fillStyle="rgba(56,189,248,.28)";[pts[0],pts[pts.length-1]].forEach(p=>{cx.beginPath();cx.arc(p[0],p[1],3,0,7);cx.fill()})});
+ pulses.forEach(p=>{p.t+=p.s;if(p.t>1)p.t=0;const [x,y]=pos(traces[p.i],p.t);const gr=cx.createRadialGradient(x,y,0,x,y,12);gr.addColorStop(0,"rgba(56,249,215,.9)");gr.addColorStop(1,"rgba(56,249,215,0)");cx.fillStyle=gr;cx.beginPath();cx.arc(x,y,12,0,7);cx.fill()});
  requestAnimationFrame(draw)})();
-
+// background glow changes colour with the section in view
+const ORB={top:["#0ea5e9","#ff7a1a"],about:["#14b8a6","#6366f1"],journey:["#ff7a1a","#0ea5e9"],projects:["#8b5cf6","#06b6d4"],skills:["#22c55e","#0ea5e9"],contact:["#ff7a1a","#a78bfa"]};
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const o=ORB[e.target.id]||ORB.top;document.documentElement.style.setProperty("--oa",o[0]);document.documentElement.style.setProperty("--ob",o[1])}}),{threshold:.35});
+["top","about","journey","projects","skills","contact"].forEach(id=>{const el=document.getElementById(id);el&&so.observe(el)});
 // robot eyes follow the cursor
 const eyes=[$("#eyeL"),$("#eyeR")],rb=$("#robot");
 addEventListener("pointermove",e=>{const r=rb.getBoundingClientRect(),cxr=r.left+r.width/2,cyr=r.top+r.height*.35,dx=Math.max(-1,Math.min(1,(e.clientX-cxr)/300)),dy=Math.max(-1,Math.min(1,(e.clientY-cyr)/300));
@@ -84,7 +92,7 @@ addEventListener("pointermove",e=>{const r=rb.getBoundingClientRect(),cxr=r.left
 // scroll progress + rover
 const rover=$("#rover");let st;
 function onScroll(){const m=document.documentElement.scrollHeight-innerHeight,p=m>0?scrollY/m:0;$("#progress").style.width=p*100+"%";
- rover.style.left=(p*(innerWidth-70))+"px";rover.classList.add("run");clearTimeout(st);st=setTimeout(()=>rover.classList.remove("run"),180)}
+ rover.style.left=(p*(innerWidth-rover.getBoundingClientRect().width-6))+"px";rover.classList.add("run");clearTimeout(st);st=setTimeout(()=>rover.classList.remove("run"),180)}
 addEventListener("scroll",onScroll,{passive:true});onScroll();
 // mobile menu
 $("#burger").addEventListener("click",()=>{const o=$("#menu").classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)});
