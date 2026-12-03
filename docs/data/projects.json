@@ -500,53 +500,75 @@
       "pushed_at": "2026-01-21T17:25:27Z",
       "image": null,
       "curated": true
+    },
+    {
+      "name": "birthday-cake-candles-python",
+      "title": "Birthday Cake Candles",
+      "summary": "Finds the tallest candle height, how many share it, and whether the arrangement is symmetric.",
+      "category": "Software",
+      "tags": [
+        "Python",
+        "Algorithms"
+      ],
+      "featured": false,
+      "language": "Python",
+      "languages": {
+        "Python": 1239
+      },
+      "url": "https://github.com/ahmedrp-tech/birthday-cake-candles-python",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-01-21T14:16:00Z",
+      "image": null,
+      "curated": true
     }
   ],
   "languages": [
     {
       "name": "Python",
       "repos": 6,
-      "pct": 24
+      "pct": 24.0
     },
     {
       "name": "HTML",
       "repos": 4,
-      "pct": 16
+      "pct": 16.0
     },
     {
       "name": "JavaScript",
       "repos": 4,
-      "pct": 16
+      "pct": 16.0
     },
     {
       "name": "CSS",
       "repos": 3,
-      "pct": 12
+      "pct": 12.0
     },
     {
       "name": "Java",
       "repos": 2,
-      "pct": 8
+      "pct": 8.0
     },
     {
       "name": "Jupyter Notebook",
       "repos": 2,
-      "pct": 8
+      "pct": 8.0
     },
     {
       "name": "C",
       "repos": 2,
-      "pct": 8
+      "pct": 8.0
     },
     {
       "name": "Dockerfile",
       "repos": 1,
-      "pct": 4
+      "pct": 4.0
     },
     {
       "name": "Assembly",
       "repos": 1,
-      "pct": 4
+      "pct": 4.0
     }
   ],
   "excluded": [
