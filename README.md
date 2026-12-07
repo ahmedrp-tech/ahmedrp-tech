@@ -55,6 +55,6 @@ I turn course assignments into real tools: an ESP32 line-following robot, a mult
 
 <a href="mailto:ahmedadisameh20@gmail.com"><img src="assets/btn-email.svg" alt="Email me"></a> <a href="https://www.linkedin.com/in/ahmed-sameh-b36990341"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a> <a href="https://ahmedrp-tech.github.io/ahmedrp-tech/"><img src="assets/btn-portfolio.svg" alt="Live portfolio"></a>
 
-<sub>Generated automatically from my public repositories by a GitHub Action (scripts/generate.py). Last update: 2026-12-06 UTC.</sub>
+<sub>Generated automatically from my public repositories by a GitHub Action (scripts/generate.py). Last update: 2026-12-07 UTC.</sub>
 
 </div>
