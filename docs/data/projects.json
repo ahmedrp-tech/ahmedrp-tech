@@ -137,13 +137,13 @@
       "featured": true,
       "language": "Python",
       "languages": {
-        "Python": 101898
+        "Python": 101720
       },
       "url": "https://github.com/ahmedrp-tech/CPU-Pipeline-Simulator-Multi-Core-Cache-Coherence-",
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T14:34:37Z",
+      "pushed_at": "2026-12-11T01:25:31Z",
       "image": null,
       "curated": true
     },
@@ -160,13 +160,13 @@
       "featured": true,
       "language": "Assembly",
       "languages": {
-        "Assembly": 12304
+        "Assembly": 12424
       },
       "url": "https://github.com/ahmedrp-tech/8086-Live-32-Bit-Arithmetic-Analyzer",
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T15:26:29Z",
+      "pushed_at": "2026-12-11T01:26:47Z",
       "image": null,
       "curated": true
     },
@@ -190,7 +190,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-02-01T19:34:09Z",
+      "pushed_at": "2026-12-11T01:16:05Z",
       "image": "img/robot.jpg",
       "curated": true
     },
@@ -213,7 +213,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-08-18T03:59:39Z",
+      "pushed_at": "2026-12-11T01:21:28Z",
       "image": null,
       "curated": true
     },
@@ -236,7 +236,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T15:55:35Z",
+      "pushed_at": "2026-12-11T01:15:07Z",
       "image": null,
       "curated": true
     },
@@ -259,7 +259,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-08-18T03:39:38Z",
+      "pushed_at": "2026-12-11T01:32:13Z",
       "image": null,
       "curated": true
     },
@@ -326,13 +326,13 @@
       "language": "C",
       "languages": {
         "C": 9275,
-        "Python": 5979
+        "Python": 5943
       },
       "url": "https://github.com/ahmedrp-tech/Operating-Systems-Linux-Tasks",
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T15:34:05Z",
+      "pushed_at": "2026-12-11T01:21:22Z",
       "image": null,
       "curated": true
     },
@@ -347,7 +347,7 @@
         "Flask"
       ],
       "featured": false,
-      "language": null,
+      "language": "Python",
       "languages": {
         "Python": 13154,
         "JavaScript": 6908,
@@ -358,7 +358,7 @@
       "homepage": null,
       "stars": 0,
       "fork": true,
-      "pushed_at": "2026-02-02T00:38:22Z",
+      "pushed_at": "2026-12-11T01:15:12Z",
       "image": null,
       "curated": true
     },
@@ -379,7 +379,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T17:15:21Z",
+      "pushed_at": "2026-12-11T01:15:05Z",
       "image": null,
       "curated": true
     },
@@ -401,7 +401,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T17:44:24Z",
+      "pushed_at": "2026-12-11T01:14:52Z",
       "image": null,
       "curated": true
     },
@@ -424,7 +424,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-02-01T19:40:42Z",
+      "pushed_at": "2026-12-11T01:21:26Z",
       "image": null,
       "curated": true
     },
@@ -449,7 +449,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T17:33:05Z",
+      "pushed_at": "2026-12-11T01:14:55Z",
       "image": null,
       "curated": true
     },
@@ -474,7 +474,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T17:22:22Z",
+      "pushed_at": "2026-12-11T01:16:09Z",
       "image": "img/movie-portal.jpg",
       "curated": true
     },
@@ -491,13 +491,13 @@
       "featured": false,
       "language": "Python",
       "languages": {
-        "Python": 10205
+        "Python": 10049
       },
       "url": "https://github.com/ahmedrp-tech/IS-Course-Project",
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T17:25:27Z",
+      "pushed_at": "2026-12-11T01:25:35Z",
       "image": null,
       "curated": true
     },
@@ -519,7 +519,7 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-01-21T14:16:00Z",
+      "pushed_at": "2026-12-11T01:15:15Z",
       "image": null,
       "curated": true
     }
@@ -546,12 +546,12 @@
       "pct": 12.0
     },
     {
-      "name": "Java",
+      "name": "Jupyter Notebook",
       "repos": 2,
       "pct": 8.0
     },
     {
-      "name": "Jupyter Notebook",
+      "name": "Java",
       "repos": 2,
       "pct": 8.0
     },
@@ -561,12 +561,12 @@
       "pct": 8.0
     },
     {
-      "name": "Dockerfile",
+      "name": "Assembly",
       "repos": 1,
       "pct": 4.0
     },
     {
-      "name": "Assembly",
+      "name": "Dockerfile",
       "repos": 1,
       "pct": 4.0
     }
