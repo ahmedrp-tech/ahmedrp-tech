@@ -301,13 +301,15 @@
       "language": "Python",
       "languages": {
         "Python": 146582,
+        "Jupyter Notebook": 4488,
+        "PowerShell": 3723,
         "HTML": 1440
       },
       "url": "https://github.com/ahmedrp-tech/Tashkeel-AI",
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-12-14T14:17:12Z",
+      "pushed_at": "2026-12-14T17:22:37Z",
       "image": null,
       "curated": true
     },
@@ -528,47 +530,52 @@
     {
       "name": "Python",
       "repos": 6,
-      "pct": 24.0
+      "pct": 22.2
     },
     {
       "name": "HTML",
       "repos": 4,
-      "pct": 16.0
+      "pct": 14.8
     },
     {
       "name": "JavaScript",
       "repos": 4,
-      "pct": 16.0
+      "pct": 14.8
+    },
+    {
+      "name": "Jupyter Notebook",
+      "repos": 3,
+      "pct": 11.1
     },
     {
       "name": "CSS",
       "repos": 3,
-      "pct": 12.0
-    },
-    {
-      "name": "Jupyter Notebook",
-      "repos": 2,
-      "pct": 8.0
+      "pct": 11.1
     },
     {
       "name": "Java",
       "repos": 2,
-      "pct": 8.0
+      "pct": 7.4
     },
     {
       "name": "C",
       "repos": 2,
-      "pct": 8.0
+      "pct": 7.4
+    },
+    {
+      "name": "PowerShell",
+      "repos": 1,
+      "pct": 3.7
     },
     {
       "name": "Assembly",
       "repos": 1,
-      "pct": 4.0
+      "pct": 3.7
     },
     {
       "name": "Dockerfile",
       "repos": 1,
-      "pct": 4.0
+      "pct": 3.7
     }
   ],
   "excluded": [
