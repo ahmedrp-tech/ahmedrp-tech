@@ -314,42 +314,6 @@
       "curated": true
     },
     {
-      "name": "Mac-LAB",
-      "title": "Mac LAB",
-      "summary": "A local multi-agent driving simulation with a real Python engine, paired baseline, live telemetry and a 3D browser lab for studying automotive safety arbitration.",
-      "category": "Software",
-      "tags": [
-        "adas",
-        "autonomous-driving",
-        "driving-simulator",
-        "fastapi",
-        "multi-agent-simulation",
-        "python",
-        "safety",
-        "simulation",
-        "telemetry",
-        "threejs",
-        "typescript"
-      ],
-      "featured": false,
-      "language": "Python",
-      "languages": {
-        "Python": 307115,
-        "TypeScript": 185895,
-        "CSS": 38679,
-        "JavaScript": 13299,
-        "Batchfile": 915,
-        "HTML": 582
-      },
-      "url": "https://github.com/ahmedrp-tech/Mac-LAB",
-      "homepage": null,
-      "stars": 0,
-      "fork": false,
-      "pushed_at": "2026-12-16T13:13:47Z",
-      "image": "img/mac-lab.jpg",
-      "curated": false
-    },
-    {
       "name": "KINETIQ",
       "title": "KINETIQ",
       "summary": "Control a simulated UR5e robot arm with hand gestures from an ordinary webcam: MediaPipe hand tracking, inverse kinematics, MuJoCo physics and a local Next.js workspace.",
@@ -383,8 +347,44 @@
       "homepage": null,
       "stars": 0,
       "fork": false,
-      "pushed_at": "2026-12-16T13:13:46Z",
+      "pushed_at": "2026-12-16T13:59:18Z",
       "image": "img/kinetiq.jpg",
+      "curated": false
+    },
+    {
+      "name": "Mac-LAB",
+      "title": "Mac LAB",
+      "summary": "A local multi-agent driving simulation with a real Python engine, paired baseline, live telemetry and a 3D browser lab for studying automotive safety arbitration.",
+      "category": "Software",
+      "tags": [
+        "adas",
+        "autonomous-driving",
+        "driving-simulator",
+        "fastapi",
+        "multi-agent-simulation",
+        "python",
+        "safety",
+        "simulation",
+        "telemetry",
+        "threejs",
+        "typescript"
+      ],
+      "featured": false,
+      "language": "Python",
+      "languages": {
+        "Python": 307115,
+        "TypeScript": 185895,
+        "CSS": 38679,
+        "JavaScript": 13299,
+        "Batchfile": 915,
+        "HTML": 582
+      },
+      "url": "https://github.com/ahmedrp-tech/Mac-LAB",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-12-16T13:45:22Z",
+      "image": "img/mac-lab.jpg",
       "curated": false
     },
     {
@@ -632,12 +632,12 @@
       "pct": 5.1
     },
     {
-      "name": "Batchfile",
+      "name": "PowerShell",
       "repos": 2,
       "pct": 5.1
     },
     {
-      "name": "PowerShell",
+      "name": "Batchfile",
       "repos": 2,
       "pct": 5.1
     },
