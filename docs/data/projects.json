@@ -117,7 +117,7 @@
     "cv": "Ahmed-Sameh-CV.pdf",
     "avatar": "https://avatars.githubusercontent.com/u/223122166?v=4",
     "followers": 5,
-    "public_repos": 19,
+    "public_repos": 21,
     "bio": "Robotics Engineering student | Low-level & systems enthusiast (8086, OS, CPU pipeline) | Python, C, Assembly, Linux",
     "url": "https://github.com/ahmedrp-tech",
     "since": "2025"
@@ -312,6 +312,81 @@
       "pushed_at": "2026-12-14T17:22:37Z",
       "image": null,
       "curated": true
+    },
+    {
+      "name": "Mac-LAB",
+      "title": "Mac LAB",
+      "summary": "Graduation project: a local multi-agent driving simulation with a real Python engine, paired baseline, live telemetry and a 3D browser lab for studying automotive safety arbitration.",
+      "category": "Software",
+      "tags": [
+        "adas",
+        "autonomous-driving",
+        "driving-simulator",
+        "fastapi",
+        "graduation-project",
+        "multi-agent-simulation",
+        "python",
+        "safety",
+        "simulation",
+        "telemetry",
+        "threejs",
+        "typescript"
+      ],
+      "featured": false,
+      "language": "Python",
+      "languages": {
+        "Python": 307115,
+        "TypeScript": 185895,
+        "CSS": 38679,
+        "JavaScript": 13299,
+        "Batchfile": 915,
+        "HTML": 582
+      },
+      "url": "https://github.com/ahmedrp-tech/Mac-LAB",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-12-16T13:13:47Z",
+      "image": null,
+      "curated": false
+    },
+    {
+      "name": "KINETIQ",
+      "title": "KINETIQ",
+      "summary": "Control a simulated UR5e robot arm with hand gestures from an ordinary webcam: MediaPipe hand tracking, inverse kinematics, MuJoCo physics and a local Next.js workspace.",
+      "category": "Robotics",
+      "tags": [
+        "computer-vision",
+        "fastapi",
+        "hand-tracking",
+        "human-robot-interaction",
+        "inverse-kinematics",
+        "mediapipe",
+        "mujoco",
+        "nextjs",
+        "robotics",
+        "simulation",
+        "teleoperation",
+        "threejs",
+        "ur5e"
+      ],
+      "featured": false,
+      "language": "Python",
+      "languages": {
+        "Python": 173655,
+        "TypeScript": 110230,
+        "PowerShell": 24780,
+        "CSS": 16795,
+        "JavaScript": 14710,
+        "Batchfile": 600
+      },
+      "url": "https://github.com/ahmedrp-tech/KINETIQ",
+      "homepage": null,
+      "stars": 0,
+      "fork": false,
+      "pushed_at": "2026-12-16T13:13:46Z",
+      "image": null,
+      "curated": false
     },
     {
       "name": "Operating-Systems-Linux-Tasks",
@@ -529,53 +604,63 @@
   "languages": [
     {
       "name": "Python",
-      "repos": 6,
-      "pct": 22.2
-    },
-    {
-      "name": "HTML",
-      "repos": 4,
-      "pct": 14.8
+      "repos": 8,
+      "pct": 20.5
     },
     {
       "name": "JavaScript",
-      "repos": 4,
-      "pct": 14.8
+      "repos": 6,
+      "pct": 15.4
+    },
+    {
+      "name": "CSS",
+      "repos": 5,
+      "pct": 12.8
+    },
+    {
+      "name": "HTML",
+      "repos": 5,
+      "pct": 12.8
     },
     {
       "name": "Jupyter Notebook",
       "repos": 3,
-      "pct": 11.1
+      "pct": 7.7
     },
     {
-      "name": "CSS",
-      "repos": 3,
-      "pct": 11.1
+      "name": "TypeScript",
+      "repos": 2,
+      "pct": 5.1
+    },
+    {
+      "name": "Batchfile",
+      "repos": 2,
+      "pct": 5.1
+    },
+    {
+      "name": "PowerShell",
+      "repos": 2,
+      "pct": 5.1
     },
     {
       "name": "Java",
       "repos": 2,
-      "pct": 7.4
+      "pct": 5.1
     },
     {
       "name": "C",
       "repos": 2,
-      "pct": 7.4
-    },
-    {
-      "name": "PowerShell",
-      "repos": 1,
-      "pct": 3.7
+      "pct": 5.1
     },
     {
       "name": "Assembly",
       "repos": 1,
-      "pct": 3.7
+      "pct": 2.6
     },
     {
       "name": "Dockerfile",
       "repos": 1,
-      "pct": 3.7
+      "pct": 2.6
     }
   ],
   "excluded": [
