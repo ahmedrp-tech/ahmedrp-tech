@@ -89,10 +89,8 @@ const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const 
 const eyes=[$("#eyeL"),$("#eyeR")],rb=$("#robot");
 addEventListener("pointermove",e=>{const r=rb.getBoundingClientRect(),cxr=r.left+r.width/2,cyr=r.top+r.height*.35,dx=Math.max(-1,Math.min(1,(e.clientX-cxr)/300)),dy=Math.max(-1,Math.min(1,(e.clientY-cyr)/300));
  eyes.forEach((el,i)=>el.setAttribute("transform",`translate(${dx*5},${dy*4})`))});
-// scroll progress + rover
-const rover=$("#rover");let st;
-function onScroll(){const m=document.documentElement.scrollHeight-innerHeight,p=m>0?scrollY/m:0;$("#progress").style.width=p*100+"%";
- rover.style.left=(p*(innerWidth-rover.getBoundingClientRect().width-6))+"px";rover.classList.add("run");clearTimeout(st);st=setTimeout(()=>rover.classList.remove("run"),180)}
+// scroll progress
+function onScroll(){const m=document.documentElement.scrollHeight-innerHeight,p=m>0?scrollY/m:0;$("#progress").style.width=p*100+"%"}
 addEventListener("scroll",onScroll,{passive:true});onScroll();
 // mobile menu
 $("#burger").addEventListener("click",()=>{const o=$("#menu").classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)});
