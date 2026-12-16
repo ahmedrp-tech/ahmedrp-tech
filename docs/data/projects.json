@@ -316,14 +316,13 @@
     {
       "name": "Mac-LAB",
       "title": "Mac LAB",
-      "summary": "Graduation project: a local multi-agent driving simulation with a real Python engine, paired baseline, live telemetry and a 3D browser lab for studying automotive safety arbitration.",
+      "summary": "A local multi-agent driving simulation with a real Python engine, paired baseline, live telemetry and a 3D browser lab for studying automotive safety arbitration.",
       "category": "Software",
       "tags": [
         "adas",
         "autonomous-driving",
         "driving-simulator",
         "fastapi",
-        "graduation-project",
         "multi-agent-simulation",
         "python",
         "safety",

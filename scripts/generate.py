@@ -64,9 +64,9 @@ for r in repos:
     projects.append({
         "name": r["name"],
         "title": c.get("title") or r["name"].replace("-", " ").replace("_", " ").strip(),
-        "summary": c.get("summary") or desc or "A project by " + P["name"] + ".",
+        "summary": cur.get("summaries", {}).get(r["name"]) or c.get("summary") or desc or "A project by " + P["name"] + ".",
         "category": c.get("category") or guess_category(r.get("language"), r.get("topics") or []),
-        "tags": c.get("tags") or (r.get("topics") or []),
+        "tags": [t for t in (c.get("tags") or (r.get("topics") or [])) if t not in cur.get("hidden_topics", [])],
         "featured": bool(c.get("featured")),
         "language": r.get("language"),
         "languages": langs,
