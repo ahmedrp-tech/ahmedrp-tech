@@ -305,5 +305,9 @@
       ],
       "summary": "Arabic text diacritisation (tashkeel) with Qwen2.5-0.5B, adapted with response-only SFT and QLoRA. Includes official evaluation, per-mark error analysis, a robustness study and a local web demo."
     }
+  },
+  "images": {
+    "Mac-LAB": "img/mac-lab.jpg",
+    "KINETIQ": "img/kinetiq.jpg"
   }
 }

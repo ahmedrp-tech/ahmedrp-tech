@@ -24,16 +24,25 @@ def guess_category(lang, topics):
 
 import re
 def readme_image(name):
-    """First real screenshot in the repo README (skips badges), for repos without a curated image."""
+    """First real screenshot in the repo README (skips badges, logos and marks), for repos without a curated image.
+    Relative paths are resolved to the raw file so the site can use them directly."""
     try:
         req = urllib.request.Request(f"https://raw.githubusercontent.com/{LOGIN}/{name}/HEAD/README.md", headers={"User-Agent": "portfolio-generator"})
         txt = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
     except Exception:
         return None
+    skip = ("shields.io", "badge", "typing-svg", "img.shields", "githubusercontent.com/u/")
+    exts = (".png", ".jpg", ".jpeg", ".webp", ".gif")
     for m in re.finditer(r'<img[^>]+src="([^"]+)"|!\[[^\]]*\]\((\S+?)\)', txt):
-        u = m.group(1) or m.group(2)
-        if u.startswith("http") and not any(b in u for b in ("shields.io", "badge", "typing-svg", "img.shields", "githubusercontent.com/u/")):
-            return u
+        u = (m.group(1) or m.group(2)).strip()
+        low = u.lower().split("?")[0]
+        if any(b in low for b in skip): continue
+        if not low.endswith(exts): continue
+        leaf = low.rsplit("/", 1)[-1]
+        if any(k in leaf for k in ("logo", "mark", "icon", "avatar", "banner", "profile", "cover")): continue
+        if u.startswith("http"): return u
+        rel = re.sub(r'^\.?/', '', u.lstrip("/"))
+        return f"https://raw.githubusercontent.com/{LOGIN}/{name}/HEAD/{rel}"
     return None
 
 repos, page = [], 1
@@ -66,7 +75,7 @@ for r in repos:
         "stars": r["stargazers_count"],
         "fork": r["fork"],
         "pushed_at": r["pushed_at"],
-        "image": c.get("image") or readme_image(r["name"]),
+        "image": cur.get("images", {}).get(r["name"]) or c.get("image") or readme_image(r["name"]),
         "curated": bool(c),
     })
 order = list(cur["projects"].keys())
